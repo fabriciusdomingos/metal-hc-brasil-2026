@@ -1,6 +1,6 @@
 # Metal e hardcore brasileiros de 2026
 
-Guia com 183 bandas e 191 lançamentos brasileiros de 2026 (álbuns, EPs, singles e discos ao vivo), de metal, hardcore e estilos próximos. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
+Guia com 184 bandas e 193 lançamentos brasileiros de 2026 (álbuns, EPs, singles e discos ao vivo), de metal, hardcore e estilos próximos. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
 
 **Site:** https://fabriciusdomingos.github.io/metal-hc-brasil-2026/
 
@@ -28,13 +28,13 @@ Atualizado em 24 de dezembro de 2026.
 | Estilo | Lançamentos |
 | --- | ---: |
 | Prog, moderno e experimental | 31 |
-| Thrash, groove e crossover | 30 |
+| Thrash, groove e crossover | 31 |
 | Não encontrado | 28 |
 | Death e doom | 27 |
 | Heavy e power | 26 |
 | Hard rock, stoner e rock | 26 |
 | Black e pagan | 15 |
-| Hardcore e punk | 8 |
+| Hardcore e punk | 9 |
 
 ## Lançamentos por estado
 
@@ -42,7 +42,7 @@ Atualizado em 24 de dezembro de 2026.
 | --- | ---: |
 | Não informado | 67 |
 | SP | 48 |
-| MG | 15 |
+| MG | 16 |
 | RS | 15 |
 | RJ | 11 |
 | Internacional | 5 |
@@ -50,8 +50,8 @@ Atualizado em 24 de dezembro de 2026.
 | GO | 5 |
 | BA | 4 |
 | PB | 3 |
+| CE | 3 |
 | PA | 2 |
-| CE | 2 |
 | DF | 2 |
 | Não confirmado | 1 |
 | MA | 1 |
@@ -66,10 +66,10 @@ Atualizado em 24 de dezembro de 2026.
 | Formato | Lançamentos |
 | --- | ---: |
 | Álbum | 137 |
-| EP | 46 |
+| EP | 47 |
 | Ao vivo | 5 |
 | EP ao vivo | 2 |
-| Single | 1 |
+| Single | 2 |
 
 ## Observações sobre bandas
 
@@ -78,6 +78,7 @@ Atualizado em 24 de dezembro de 2026.
 | Àlfar Quest | Projeto Brasil/EUA/Europa |
 | Andria Busic | Músico do Dr. Sin |
 | Avidious | Origem brasileira não confirmada: as fontes só citam o multi-instrumentista Chia-Hung “Hank” Lin |
+| Basta | Com ex-integrantes do Uganga |
 | Brother Against Brother | Projeto com os vocalistas Renan Zonta e Nando Fernandes |
 | Confessori | Primeiro álbum solo do baterista Ricardo Confessori (ex-Angra e Shaman) |
 | Connecting Pieces | Com Leandro Caçoilo, também do Viper |
@@ -120,6 +121,8 @@ Atualizado em 24 de dezembro de 2026.
 - [Igor Miranda: guia de lançamentos de 2026](https://igormiranda.com.br/2026/01/albuns-rock-metal-2026-guia/)
 - [Spirit of Metal: catálogo de bandas brasileiras](https://www.spirit-of-metal.com/en/bands/Brazil/2)
 - [Deck: Haru e a Corja, Devorar](https://www.deckdisc.com.br/discos/haru-e-a-corja-devorar/)
+- [Haru e a Corja, Quem Paga? (Tenho Mais Discos Que Amigos)](https://www.tenhomaisdiscosqueamigos.com/2026/12/11/haru-e-a-corja-indignacao-social-single-quem-paga-video/)
+- [Basta, Manual para Dias Estranhos (Rato de Show)](https://www.ratodeshow.com.br/basta-lanca-o-ep-de-estreia-manual-para-dias-estranhos)
 
 ## Arquivos
 
