@@ -1,6 +1,6 @@
 # Metal e hardcore brasileiros de 2026
 
-Guia com 182 bandas e 190 lançamentos brasileiros de 2026 (álbuns, EPs e discos ao vivo), de metal, hardcore e estilos próximos. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
+Guia com 183 bandas e 191 lançamentos brasileiros de 2026 (álbuns, EPs, singles e discos ao vivo), de metal, hardcore e estilos próximos. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
 
 **Site:** https://fabriciusdomingos.github.io/metal-hc-brasil-2026/
 
@@ -17,7 +17,7 @@ Atualizado em 24 de dezembro de 2026.
 | Campo | O que significa |
 | --- | --- |
 | Banda e disco | Nomes como aparecem nas fontes |
-| Formato | Álbum, EP, Ao vivo ou EP ao vivo |
+| Formato | Álbum, EP, Single, Ao vivo ou EP ao vivo |
 | Estilo | Grupo amplo, feito para filtrar |
 | Subestilo | Descrição mais específica, conforme as fontes |
 | Cidade e estado | "Não informado" quando a fonte não diz. "Internacional" para projetos divididos entre países ou baseados fora do Brasil |
@@ -28,7 +28,7 @@ Atualizado em 24 de dezembro de 2026.
 | Estilo | Lançamentos |
 | --- | ---: |
 | Prog, moderno e experimental | 31 |
-| Thrash, groove e crossover | 29 |
+| Thrash, groove e crossover | 30 |
 | Não encontrado | 28 |
 | Death e doom | 27 |
 | Heavy e power | 26 |
@@ -51,10 +51,10 @@ Atualizado em 24 de dezembro de 2026.
 | BA | 4 |
 | PB | 3 |
 | PA | 2 |
+| CE | 2 |
 | DF | 2 |
 | Não confirmado | 1 |
 | MA | 1 |
-| CE | 1 |
 | SC | 1 |
 | AL | 1 |
 | PE | 1 |
@@ -69,6 +69,7 @@ Atualizado em 24 de dezembro de 2026.
 | EP | 46 |
 | Ao vivo | 5 |
 | EP ao vivo | 2 |
+| Single | 1 |
 
 ## Observações sobre bandas
 
@@ -82,6 +83,7 @@ Atualizado em 24 de dezembro de 2026.
 | Connecting Pieces | Com Leandro Caçoilo, também do Viper |
 | Divulsor | Projeto de um músico só |
 | Gustavo Di Padua | Guitarrista solo (ex-Almah) |
+| Haru e a Corja | Antiga Corja!, mudou de nome em 2026 |
 | Hurricanes | Formada no RS, hoje radicada em São Paulo |
 | Ivan Busic | Músico do Dr. Sin |
 | Left Arm Jack | Projeto Brasil/Canadá/Alemanha |
@@ -117,6 +119,7 @@ Atualizado em 24 de dezembro de 2026.
 - [O SubSolo: 5 álbuns conceituais](https://osubsolo.com/cinco-albuns-conceituais-do-metal-nacional-lancados-em-2026)
 - [Igor Miranda: guia de lançamentos de 2026](https://igormiranda.com.br/2026/01/albuns-rock-metal-2026-guia/)
 - [Spirit of Metal: catálogo de bandas brasileiras](https://www.spirit-of-metal.com/en/bands/Brazil/2)
+- [Deck: Haru e a Corja, Devorar](https://www.deckdisc.com.br/discos/haru-e-a-corja-devorar/)
 
 ## Arquivos
 

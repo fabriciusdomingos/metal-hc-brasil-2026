@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <title>Metal e HC brasileiros 2026</title>
-<meta name="description" content="182 bandas e 190 discos, EPs e ao vivos. Filtre por estilo e estado e saia ouvindo.">
+<meta name="description" content="183 bandas e 191 lançamentos, entre discos, EPs, singles e ao vivos. Filtre por estilo e estado e saia ouvindo.">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Metal e hardcore brasileiros de 2026"><meta property="og:description" content="182 bandas e 190 discos, EPs e ao vivos. Filtre por estilo e estado e saia ouvindo.">
+<meta property="og:title" content="Metal e hardcore brasileiros de 2026"><meta property="og:description" content="183 bandas e 191 lançamentos, entre discos, EPs, singles e ao vivos. Filtre por estilo e estado e saia ouvindo.">
 <meta property="og:url" content="https://fabriciusdomingos.github.io/metal-hc-brasil-2026/"><meta property="og:image" content="https://fabriciusdomingos.github.io/metal-hc-brasil-2026/capa.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -28,7 +28,7 @@ header p{margin:8px 0 0;max-width:60ch}
 #ir{color:#fff;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
 .spk{display:block;width:100%;height:20px;background:var(--bg)}
 </style>
-<header><div class="in"><h1>Metal e hardcore brasileiros de 2026</h1><p>182 bandas, 190 álbuns, EPs e discos ao vivo. Escolha um estilo ou estado e saia ouvindo.</p><a id="ir" href="#sobre">Sobre a lista</a></div></header>
+<header><div class="in"><h1>Metal e hardcore brasileiros de 2026</h1><p>183 bandas, 191 lançamentos: álbuns, EPs, singles e discos ao vivo. Escolha um estilo ou estado e saia ouvindo.</p><a id="ir" href="#sobre">Sobre a lista</a></div></header>
 <svg class="spk" aria-hidden="true"><defs><pattern id="s" width="24" height="20" patternUnits="userSpaceOnUse"><path d="M0 0H24L12 19Z" fill="#b3001b"/><path d="M12 0H24L12 19Z" fill="#7d0013"/></pattern></defs><rect width="100%" height="20" fill="url(#s)"/></svg>
 <style>
 .bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:2px solid var(--ink);padding:10px 0}
@@ -143,6 +143,7 @@ const D=[
 ["Grinder", "O Ódio Ainda Queima", "Álbum", "Thrash, groove e crossover", "Thrash", "Não informado", "SP", ""],
 ["Gryndt", "The Puppet Strings – Pt. 1", "EP", "Thrash, groove e crossover", "Heavy/thrash", "São Paulo", "SP", ""],
 ["Gustavo Di Padua", "Elephant", "Álbum", "Hard rock, stoner e rock", "Não informado", "Rio de Janeiro", "RJ", "Guitarrista solo (ex-Almah)"],
+["Haru e a Corja", "Devorar", "Single", "Thrash, groove e crossover", "Metal/hardcore", "Fortaleza", "CE", "Antiga Corja!, mudou de nome em 2026"],
 ["Headhunter D.C.", "Rise of the Damned...", "Álbum", "Death e doom", "Death", "Salvador", "BA", ""],
 ["Headspawn", "Samsara", "EP", "Thrash, groove e crossover", "Groove/alternativo", "João Pessoa", "PB", ""],
 ["Heaven’s Guardian", "Chronos: The Other Side", "Álbum", "Heavy e power", "Power", "Não informado", "Não informado", ""],
@@ -278,7 +279,7 @@ let e='',pick=null;
 $('st').innerHTML=['',...S].map(s=>`<button data-s="${s}">${s==='Não encontrado'?'Sem estilo':s||'Todos'} (${s?cnt(3,s):D.length})</button>`).join('');
 const ufs=[...new Set(D.map(r=>r[6]))].sort((a,b)=>(!UF[a]-!UF[b])||(UF[a]||a).localeCompare(UF[b]||b,'pt'));
 $('uf').innerHTML='<option value="">Todos os estados</option>'+ufs.map(u=>`<option value="${u}">${UF[u]||u} (${cnt(6,u)})</option>`).join('');
-$('fm').innerHTML='<option value="">Todos os formatos</option>'+['Álbum','EP','Ao vivo','EP ao vivo'].map(f=>`<option>${f}</option>`).join('');
+$('fm').innerHTML='<option value="">Todos os formatos</option>'+['Álbum','EP','Single','Ao vivo','EP ao vivo'].map(f=>`<option>${f}</option>`).join('');
 const card=(r,p)=>{const q=encodeURIComponent(r[0]+' '+r[1]);
  const loc=[r[5]!==NI&&r[5],r[6]!==NI&&r[6]!=='Não confirmado'&&(r[5]===NI?UF[r[6]]||r[6]:r[6])].filter(Boolean).join(', ');
  const sub=r[4]!==NI?r[4]:r[3]!=='Não encontrado'?r[3]:'';
