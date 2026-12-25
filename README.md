@@ -1,6 +1,6 @@
 # Metal e hardcore brasileiros de 2026
 
-Guia com 578 bandas e 713 lançamentos brasileiros de 2026 (álbuns, EPs, singles e discos ao vivo), de metal, hardcore e estilos próximos. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
+Guia com 577 bandas e 711 lançamentos brasileiros de 2026 (álbuns, EPs, singles e discos ao vivo), de metal, hardcore e estilos próximos. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
 
 **Site:** https://fabriciusdomingos.github.io/metal-hc-brasil-2026/
 
@@ -10,7 +10,7 @@ Atualizado em 25 de dezembro de 2026.
 
 - A ordem é alfabética por banda. Não é um ranking.
 - Estilo e origem vêm de sites, catálogos e, em alguns casos, só do resumo da busca. Nem sempre descrevem o disco de 2026.
-- Destaques: 193 lançamentos. Os outros 520 vieram da lista de álbuns e EPs brasileiros de 2026 do Metal Archives.
+- Destaques: 193 lançamentos. Os outros 518 vieram da lista de álbuns e EPs brasileiros de 2026 do Metal Archives.
 - O estilo dessas bandas vem do Metal Archives. Em parte delas, veio de uma cópia pública de novembro de 2024, cruzada pelo nome, então bandas homônimas podem ter o estilo trocado.
 - Podem existir erros e omissões. Correções são bem-vindas.
 
@@ -36,28 +36,28 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 
 | Estilo | Lançamentos |
 | --- | ---: |
-| Black e pagan | 300 |
-| Death e doom | 169 |
+| Black e pagan | 298 |
+| Death e doom | 172 |
 | Thrash, groove e crossover | 80 |
 | Heavy e power | 55 |
 | Prog, moderno e experimental | 47 |
 | Hard rock, stoner e rock | 34 |
-| Não encontrado | 19 |
+| Não encontrado | 16 |
 | Hardcore e punk | 9 |
 
 ## Lançamentos por estado
 
 | Estado | Lançamentos |
 | --- | ---: |
-| Não informado | 581 |
-| SP | 49 |
+| Não informado | 577 |
+| SP | 50 |
 | MG | 16 |
 | RS | 15 |
 | RJ | 13 |
 | GO | 6 |
 | Internacional | 5 |
 | PR | 5 |
-| BA | 4 |
+| BA | 5 |
 | CE | 3 |
 | PB | 3 |
 | PA | 2 |
@@ -76,7 +76,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Formato | Lançamentos |
 | --- | ---: |
 | Álbum | 363 |
-| EP | 341 |
+| EP | 339 |
 | Ao vivo | 5 |
 | EP ao vivo | 2 |
 | Single | 2 |
