@@ -12,8 +12,13 @@ Atualizado em 25 de dezembro de 2026.
 - Estilo e origem vêm de sites, catálogos e, em alguns casos, só do resumo da busca. Nem sempre descrevem o disco de 2026.
 - Destaques: 193 lançamentos. Os outros 520 vieram da lista de álbuns e EPs brasileiros de 2026 do Metal Archives.
 - O estilo dessas bandas vem do Metal Archives. Em parte delas, veio de uma cópia pública de novembro de 2024, cruzada pelo nome, então bandas homônimas podem ter o estilo trocado.
-- Bandas neonazistas (RAC e NSBM) ficam de fora quando identificadas. Se alguma passou, avise.
 - Podem existir erros e omissões. Correções são bem-vindas.
+
+## Sem espaço para neonazismo
+
+Bandas neonazistas ou com qualquer tipo de apologia ao nazismo foram excluídas da lista. Isso inclui os rótulos RAC (Rock Against Communism) e NSBM (black metal nacional-socialista).
+
+O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise [abrindo uma issue](https://github.com/fabriciusdomingos/metal-hc-brasil-2026/issues) ou falando direto comigo, que ela será removida.
 
 ## Campos
 
@@ -32,12 +37,12 @@ Atualizado em 25 de dezembro de 2026.
 | Estilo | Lançamentos |
 | --- | ---: |
 | Black e pagan | 300 |
-| Não encontrado | 133 |
-| Death e doom | 96 |
-| Thrash, groove e crossover | 58 |
-| Prog, moderno e experimental | 44 |
-| Heavy e power | 43 |
-| Hard rock, stoner e rock | 30 |
+| Death e doom | 169 |
+| Thrash, groove e crossover | 80 |
+| Heavy e power | 55 |
+| Prog, moderno e experimental | 47 |
+| Hard rock, stoner e rock | 34 |
+| Não encontrado | 19 |
 | Hardcore e punk | 9 |
 
 ## Lançamentos por estado
