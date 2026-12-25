@@ -38,40 +38,40 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | --- | ---: |
 | Black e pagan | 298 |
 | Death e doom | 172 |
-| Thrash, groove e crossover | 80 |
+| Thrash, groove e crossover | 82 |
 | Heavy e power | 55 |
-| Prog, moderno e experimental | 47 |
-| Hard rock, stoner e rock | 34 |
-| Não encontrado | 16 |
-| Hardcore e punk | 9 |
+| Prog, moderno e experimental | 52 |
+| Hard rock, stoner e rock | 39 |
+| Hardcore e punk | 11 |
+| Não encontrado | 2 |
 
 ## Lançamentos por estado
 
 | Estado | Lançamentos |
 | --- | ---: |
-| SP | 208 |
-| Não informado | 125 |
-| RS | 56 |
-| RJ | 50 |
+| SP | 223 |
+| Não informado | 101 |
+| RS | 58 |
+| RJ | 52 |
 | MG | 50 |
 | PR | 49 |
 | BA | 34 |
 | DF | 24 |
-| SC | 17 |
+| SC | 18 |
 | PA | 14 |
-| PE | 13 |
+| PE | 14 |
 | CE | 13 |
+| GO | 11 |
 | ES | 9 |
-| GO | 9 |
 | PB | 8 |
 | RN | 7 |
 | Internacional | 5 |
 | AM | 5 |
 | AL | 3 |
+| SE | 3 |
 | MA | 2 |
 | MS | 2 |
 | MT | 2 |
-| SE | 2 |
 | TO | 1 |
 | Não confirmado | 1 |
 | PI | 1 |
@@ -104,10 +104,12 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Connecting Pieces | Com Leandro Caçoilo, também do Viper |
 | Defecation of Putrid Blood | Também em Cascavel, PR |
 | Divulsor | Projeto de um músico só |
+| Falchi | Projeto da guitarrista Jéssica Falchi (ex-Crypta), natural de Monte Alto |
 | Gennocyde | Também em Junqueiro, AL |
 | Gustavo Di Padua | Guitarrista solo (ex-Almah) |
 | Haru e a Corja | Antiga Corja!, mudou de nome em 2026 |
 | Hurricanes | Formada no RS, hoje radicada em São Paulo |
+| Indira Castillo | Ex-vocalista da Malvada |
 | Ivan Busic | Músico do Dr. Sin |
 | Krig | Hoje baseada em Deux-Montagnes, Canadá |
 | Lamúria Abissal | Também em Paulo Afonso, BA |
@@ -130,9 +132,11 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | The Voodoo Kitchen | Projeto Brasil/Irlanda |
 | Themalefik | Hoje baseada em Nagoya, Japão |
 | Tito Falaschi | Ex-Symbols |
-| Trompas | Banda de Wally, ex-CPM 22 |
+| Trompas | Banda de Wally, ex-CPM 22; dividida entre São Paulo e Porto Alegre |
+| Varado | Duo de Anderson Foca e Fabrício Nobre |
 | Vexatan | Projeto de um músico só |
 | Virgolamia | Hoje baseada em Cagliari, Itália |
+| Vítor Gomes | Nascido em Teresina (PI), radicado em Campinas |
 | Wild Hunt | Formada em Aracaju, SE |
 
 ## Fontes
