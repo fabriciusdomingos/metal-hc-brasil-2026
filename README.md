@@ -1,6 +1,6 @@
 # Metal e hardcore brasileiros de 2026
 
-Guia com 587 bandas e 721 lançamentos brasileiros de 2026 (álbuns, EPs, singles e discos ao vivo), de metal, hardcore e estilos próximos. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
+Guia com 585 bandas e 719 lançamentos brasileiros de 2026 (álbuns, EPs, singles e discos ao vivo), de metal, hardcore e estilos próximos. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
 
 **Site:** https://fabriciusdomingos.github.io/metal-hc-brasil-2026/
 
@@ -10,13 +10,15 @@ Atualizado em 25 de dezembro de 2026.
 
 - A ordem é alfabética por banda. Não é um ranking.
 - Estilo e origem vêm de sites, catálogos e, em alguns casos, só do resumo da busca. Nem sempre descrevem o disco de 2026.
-- Destaques: 206 lançamentos. Os outros 515 vieram da lista de álbuns e EPs brasileiros de 2026 do Metal Archives.
+- Destaques: 206 lançamentos. Os outros 513 vieram da lista de álbuns e EPs brasileiros de 2026 do Metal Archives.
 - O estilo e a cidade dessas bandas vêm do Metal Archives. Em parte delas, veio de uma cópia pública de novembro de 2024, cruzada pelo nome, então bandas homônimas podem ter o estilo trocado.
 - Podem existir erros e omissões. Correções são bem-vindas.
 
 ## Sem espaço para neonazismo
 
 Bandas neonazistas ou com qualquer tipo de apologia ao nazismo foram excluídas da lista. Isso inclui os rótulos RAC (Rock Against Communism) e NSBM (black metal nacional-socialista).
+
+Discos lançados por selos ligados ao NSBM também ficam de fora, mesmo quando não encontramos apologia da própria banda.
 
 O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise [abrindo uma issue](https://github.com/fabriciusdomingos/metal-hc-brasil-2026/issues) ou falando direto comigo, que ela será removida.
 
@@ -36,7 +38,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 
 | Estilo | Lançamentos |
 | --- | ---: |
-| Black e pagan | 295 |
+| Black e pagan | 293 |
 | Death e doom | 172 |
 | Thrash, groove e crossover | 82 |
 | Heavy e power | 55 |
@@ -51,13 +53,13 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | --- | ---: |
 | SP | 229 |
 | Não informado | 98 |
-| RS | 58 |
+| RS | 57 |
 | RJ | 52 |
 | PR | 50 |
 | MG | 50 |
 | BA | 34 |
 | DF | 25 |
-| SC | 18 |
+| SC | 17 |
 | PA | 15 |
 | GO | 14 |
 | PE | 14 |
@@ -81,7 +83,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 
 | Formato | Lançamentos |
 | --- | ---: |
-| Álbum | 369 |
+| Álbum | 367 |
 | EP | 343 |
 | Ao vivo | 5 |
 | EP ao vivo | 2 |
