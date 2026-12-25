@@ -1,15 +1,17 @@
 # Metal e hardcore brasileiros de 2026
 
-Guia com 184 bandas e 193 lançamentos brasileiros de 2026 (álbuns, EPs, singles e discos ao vivo), de metal, hardcore e estilos próximos. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
+Guia com 579 bandas e 715 lançamentos brasileiros de 2026 (álbuns, EPs, singles e discos ao vivo), de metal, hardcore e estilos próximos. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
 
 **Site:** https://fabriciusdomingos.github.io/metal-hc-brasil-2026/
 
-Atualizado em 24 de dezembro de 2026.
+Atualizado em 25 de dezembro de 2026.
 
 ## Sobre a lista
 
 - A ordem é alfabética por banda. Não é um ranking.
 - Estilo e origem vêm de sites, catálogos e, em alguns casos, só do resumo da busca. Nem sempre descrevem o disco de 2026.
+- Destaques: 193 lançamentos. Os outros 522 vieram da lista de álbuns e EPs brasileiros de 2026 do Metal Archives.
+- O estilo dessas bandas vem de uma cópia pública do catálogo de novembro de 2024 e foi cruzado pelo nome, então bandas homônimas podem ter o estilo trocado. Quem entrou depois disso ficou sem estilo.
 - Podem existir erros e omissões. Correções são bem-vindas.
 
 ## Campos
@@ -22,37 +24,39 @@ Atualizado em 24 de dezembro de 2026.
 | Subestilo | Descrição mais específica, conforme as fontes |
 | Cidade e estado | "Não informado" quando a fonte não diz. "Internacional" para projetos divididos entre países ou baseados fora do Brasil |
 | Observação | Contexto sobre a banda, quando há |
+| Destaque | 1 para os lançamentos de listas de revistas e sites ou indicados por amigos; 0 para os que vieram só do Metal Archives |
 
 ## Lançamentos por estilo
 
 | Estilo | Lançamentos |
 | --- | ---: |
-| Prog, moderno e experimental | 31 |
-| Thrash, groove e crossover | 31 |
-| Não encontrado | 28 |
-| Death e doom | 27 |
-| Heavy e power | 26 |
-| Hard rock, stoner e rock | 26 |
-| Black e pagan | 15 |
+| Não encontrado | 319 |
+| Black e pagan | 112 |
+| Death e doom | 96 |
+| Thrash, groove e crossover | 62 |
+| Prog, moderno e experimental | 44 |
+| Heavy e power | 43 |
+| Hard rock, stoner e rock | 30 |
 | Hardcore e punk | 9 |
 
 ## Lançamentos por estado
 
 | Estado | Lançamentos |
 | --- | ---: |
-| Não informado | 67 |
-| SP | 48 |
+| Não informado | 583 |
+| SP | 49 |
 | MG | 16 |
 | RS | 15 |
-| RJ | 11 |
+| RJ | 13 |
+| GO | 6 |
 | Internacional | 5 |
 | PR | 5 |
-| GO | 5 |
 | BA | 4 |
-| PB | 3 |
 | CE | 3 |
+| PB | 3 |
 | PA | 2 |
 | DF | 2 |
+| ES | 2 |
 | Não confirmado | 1 |
 | MA | 1 |
 | SC | 1 |
@@ -65,8 +69,8 @@ Atualizado em 24 de dezembro de 2026.
 
 | Formato | Lançamentos |
 | --- | ---: |
-| Álbum | 137 |
-| EP | 47 |
+| Álbum | 364 |
+| EP | 342 |
 | Ao vivo | 5 |
 | EP ao vivo | 2 |
 | Single | 2 |
@@ -123,6 +127,8 @@ Atualizado em 24 de dezembro de 2026.
 - [Deck: Haru e a Corja, Devorar](https://www.deckdisc.com.br/discos/haru-e-a-corja-devorar/)
 - [Haru e a Corja, Quem Paga? (Tenho Mais Discos Que Amigos)](https://www.tenhomaisdiscosqueamigos.com/2026/12/11/haru-e-a-corja-indignacao-social-single-quem-paga-video/)
 - [Basta, Manual para Dias Estranhos (Rato de Show)](https://www.ratodeshow.com.br/basta-lanca-o-ep-de-estreia-manual-para-dias-estranhos)
+- [Encyclopaedia Metallum: The Metal Archives](https://www.metal-archives.com/), busca de álbuns e EPs do Brasil em 2026
+- [Metal Catalog](https://plasticfactorywastaken.github.io/metal-archives-catalog/), com dados do [Kaggle](https://www.kaggle.com/datasets/guimacrlh/every-metal-archives-band-october-2024): estilos das bandas
 
 ## Arquivos
 
