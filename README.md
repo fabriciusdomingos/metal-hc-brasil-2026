@@ -11,7 +11,7 @@ Atualizado em 25 de dezembro de 2026.
 - A ordem é alfabética por banda. Não é um ranking.
 - Estilo e origem vêm de sites, catálogos e, em alguns casos, só do resumo da busca. Nem sempre descrevem o disco de 2026.
 - Destaques: 193 lançamentos. Os outros 518 vieram da lista de álbuns e EPs brasileiros de 2026 do Metal Archives.
-- O estilo dessas bandas vem do Metal Archives. Em parte delas, veio de uma cópia pública de novembro de 2024, cruzada pelo nome, então bandas homônimas podem ter o estilo trocado.
+- O estilo e a cidade dessas bandas vêm do Metal Archives. Em parte delas, veio de uma cópia pública de novembro de 2024, cruzada pelo nome, então bandas homônimas podem ter o estilo trocado.
 - Podem existir erros e omissões. Correções são bem-vindas.
 
 ## Sem espaço para neonazismo
@@ -49,27 +49,33 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 
 | Estado | Lançamentos |
 | --- | ---: |
-| Não informado | 577 |
-| SP | 50 |
-| MG | 16 |
-| RS | 15 |
-| RJ | 13 |
-| GO | 6 |
+| SP | 208 |
+| Não informado | 125 |
+| RS | 56 |
+| RJ | 50 |
+| MG | 50 |
+| PR | 49 |
+| BA | 34 |
+| DF | 24 |
+| SC | 17 |
+| PA | 14 |
+| PE | 13 |
+| CE | 13 |
+| ES | 9 |
+| GO | 9 |
+| PB | 8 |
+| RN | 7 |
 | Internacional | 5 |
-| PR | 5 |
-| BA | 5 |
-| CE | 3 |
-| PB | 3 |
-| PA | 2 |
-| DF | 2 |
-| ES | 2 |
+| AM | 5 |
+| AL | 3 |
+| MA | 2 |
+| MS | 2 |
+| MT | 2 |
+| SE | 2 |
+| TO | 1 |
 | Não confirmado | 1 |
-| MA | 1 |
-| SC | 1 |
-| AL | 1 |
-| PE | 1 |
-| RN | 1 |
-| SE | 1 |
+| PI | 1 |
+| RO | 1 |
 
 ## Lançamentos por formato
 
@@ -85,32 +91,48 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 
 | Banda | Observação |
 | --- | --- |
+| Abductions | Hoje baseada em Tenerife, Espanha |
+| Abyssal Forest | Hoje baseada na Bélgica |
 | Àlfar Quest | Projeto Brasil/EUA/Europa |
 | Andria Busic | Músico do Dr. Sin |
+| Arcania | Também em Aparecida de Goiânia, GO |
 | Avidious | Origem brasileira não confirmada: as fontes só citam o multi-instrumentista Chia-Hung “Hank” Lin |
 | Basta | Com ex-integrantes do Uganga |
+| Bleak Serenity | Também na Bahia |
 | Brother Against Brother | Projeto com os vocalistas Renan Zonta e Nando Fernandes |
 | Confessori | Primeiro álbum solo do baterista Ricardo Confessori (ex-Angra e Shaman) |
 | Connecting Pieces | Com Leandro Caçoilo, também do Viper |
+| Defecation of Putrid Blood | Também em Cascavel, PR |
 | Divulsor | Projeto de um músico só |
+| Gennocyde | Também em Junqueiro, AL |
 | Gustavo Di Padua | Guitarrista solo (ex-Almah) |
 | Haru e a Corja | Antiga Corja!, mudou de nome em 2026 |
 | Hurricanes | Formada no RS, hoje radicada em São Paulo |
 | Ivan Busic | Músico do Dr. Sin |
+| Krig | Hoje baseada em Deux-Montagnes, Canadá |
+| Lamúria Abissal | Também em Paulo Afonso, BA |
 | Left Arm Jack | Projeto Brasil/Canadá/Alemanha |
 | Lufeh | Fundada por brasileiros, baseada em Los Angeles |
 | Luna’s Tangram | Projeto solo de Du Gama |
 | Mad Sneaks | Regravação em inglês do álbum de estreia, de 2012 |
 | Mãe Serpente | Da região do Vale do Aço |
 | Matanza Inc. | Formada por ex-integrantes do Matanza, do RJ |
+| Mental Autopsy | Também em Brasília, DF |
 | Mortem Solis | Projeto solo |
+| Nervosa | Hoje baseada em Trikala, Tessália, Grécia |
+| Opus Funebre | Hoje baseada em Portugal |
 | Ritualist | Da região metropolitana de Porto Alegre |
+| Self-Deceiver | Hoje baseada em Bogotá, Colômbia |
 | Sepultura | EP de despedida, após mais de 40 anos de carreira |
+| Storia | Também em São Paulo |
+| Supremo Oculto | Também em Milton Keynes, Inglaterra |
 | Symphony Towers | Projeto de um músico só, hoje baseado em Bangkok |
 | The Voodoo Kitchen | Projeto Brasil/Irlanda |
+| Themalefik | Hoje baseada em Nagoya, Japão |
 | Tito Falaschi | Ex-Symbols |
 | Trompas | Banda de Wally, ex-CPM 22 |
 | Vexatan | Projeto de um músico só |
+| Virgolamia | Hoje baseada em Cagliari, Itália |
 | Wild Hunt | Formada em Aracaju, SE |
 
 ## Fontes
@@ -133,7 +155,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 - [Deck: Haru e a Corja, Devorar](https://www.deckdisc.com.br/discos/haru-e-a-corja-devorar/)
 - [Haru e a Corja, Quem Paga? (Tenho Mais Discos Que Amigos)](https://www.tenhomaisdiscosqueamigos.com/2026/12/11/haru-e-a-corja-indignacao-social-single-quem-paga-video/)
 - [Basta, Manual para Dias Estranhos (Rato de Show)](https://www.ratodeshow.com.br/basta-lanca-o-ep-de-estreia-manual-para-dias-estranhos)
-- [Encyclopaedia Metallum: The Metal Archives](https://www.metal-archives.com/), busca de álbuns e EPs do Brasil em 2026
+- [Encyclopaedia Metallum: The Metal Archives](https://www.metal-archives.com/), busca de álbuns e EPs do Brasil em 2026, com estilo e cidade
 - [Metal Catalog](https://plasticfactorywastaken.github.io/metal-archives-catalog/), com dados do [Kaggle](https://www.kaggle.com/datasets/guimacrlh/every-metal-archives-band-october-2024): estilos das bandas
 
 ## Arquivos
