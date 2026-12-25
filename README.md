@@ -1,6 +1,6 @@
 # Metal e hardcore brasileiros de 2026
 
-Guia com 590 bandas e 724 lançamentos brasileiros de 2026 (álbuns, EPs, singles e discos ao vivo), de metal, hardcore e estilos próximos. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
+Guia com 588 bandas e 722 lançamentos brasileiros de 2026 (álbuns, EPs, singles e discos ao vivo), de metal, hardcore e estilos próximos. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
 
 **Site:** https://fabriciusdomingos.github.io/metal-hc-brasil-2026/
 
@@ -10,7 +10,7 @@ Atualizado em 25 de dezembro de 2026.
 
 - A ordem é alfabética por banda. Não é um ranking.
 - Estilo e origem vêm de sites, catálogos e, em alguns casos, só do resumo da busca. Nem sempre descrevem o disco de 2026.
-- Destaques: 206 lançamentos. Os outros 518 vieram da lista de álbuns e EPs brasileiros de 2026 do Metal Archives.
+- Destaques: 206 lançamentos. Os outros 516 vieram da lista de álbuns e EPs brasileiros de 2026 do Metal Archives.
 - O estilo e a cidade dessas bandas vêm do Metal Archives. Em parte delas, veio de uma cópia pública de novembro de 2024, cruzada pelo nome, então bandas homônimas podem ter o estilo trocado.
 - Podem existir erros e omissões. Correções são bem-vindas.
 
@@ -36,7 +36,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 
 | Estilo | Lançamentos |
 | --- | ---: |
-| Black e pagan | 298 |
+| Black e pagan | 296 |
 | Death e doom | 172 |
 | Thrash, groove e crossover | 82 |
 | Heavy e power | 55 |
@@ -50,7 +50,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Estado | Lançamentos |
 | --- | ---: |
 | SP | 229 |
-| Não informado | 101 |
+| Não informado | 99 |
 | RS | 58 |
 | RJ | 52 |
 | PR | 50 |
@@ -81,7 +81,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 
 | Formato | Lançamentos |
 | --- | ---: |
-| Álbum | 371 |
+| Álbum | 369 |
 | EP | 344 |
 | Ao vivo | 5 |
 | EP ao vivo | 2 |
