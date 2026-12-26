@@ -20,12 +20,3 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           LIMITE: ${{ inputs.limite || '95' }}
         run: python3 buscar_links.py "$LIMITE"
-      - name: Gravar e publicar
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          git add links.json buscas.json
-          if git diff --cached --quiet; then echo "Nada novo"; exit 0; fi
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "Atualiza links do YouTube"
-          git pull -q --rebase && git push -q
-          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "Publicação do site não foi pedida"
