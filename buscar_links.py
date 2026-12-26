@@ -49,7 +49,8 @@ def titulos(disco):
 
 def mesmo_canal(canal, banda):
     c = nrm(re.sub(r'\s+-\s+(Topic|Tema|Tópico)$', '', canal))
-    return c == banda or c in (banda + ' official', banda + ' oficial', banda + ' band', 'banda ' + banda)
+    nomes = (banda, banda + ' official', banda + ' oficial', banda + ' band', 'banda ' + banda)
+    return c.replace(' ', '') in [x.replace(' ', '') for x in nomes]
 
 
 def mesmo_disco(texto, ts):
