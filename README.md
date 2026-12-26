@@ -169,3 +169,4 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 - `index.html`: o site inteiro. Os dados ficam na lista `D`, no fim do arquivo, com um lançamento por linha.
 - `capa.png`: imagem da prévia do link.
 - `links.json`: links diretos já confirmados (YouTube Music e Bandcamp). Quem não está nele abre uma busca pela banda e pelo disco.
+- `buscar_links.py` e `.github/workflows/links.yml`: rotina que procura os discos na busca oficial do YouTube e grava os achados em `links.json`. `buscas.json` guarda o que já foi procurado.
