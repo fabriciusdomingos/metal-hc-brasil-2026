@@ -1,5 +1,7 @@
 name: Procurar links no YouTube
 on:
+  schedule:
+    - cron: '17 9 * * *' # todo dia, 6h17 em Brasília, depois que a cota do YouTube zera
   workflow_dispatch:
     inputs:
       limite:
