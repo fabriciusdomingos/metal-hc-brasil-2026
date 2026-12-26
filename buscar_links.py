@@ -59,18 +59,37 @@ def mesmo_disco(texto, ts):
     return t in ts or nrm(re.sub(r'\([^)]*\)', '', texto)) in ts
 
 
+def slug(s):
+    return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
+
+
+def bandcamp(texto, banda, disco):
+    """Link do Bandcamp citado numa descrição: a página do disco ou, se não houver, a da banda."""
+    b = nrm(banda).replace(' ', '')
+    slugs = {slug(t) for t in (disco, re.sub(r'\([^)]*\)', '', disco))} | {slug(t) for t in titulos(disco)}
+    pagina = None
+    for sub, resto in re.findall(r'(?:https?://)?([a-z0-9-]+)\.bandcamp\.com(/album/[\w%-]+)?', texto, re.I):
+        sub = sub.lower()
+        if resto and resto[7:].lower() in slugs:
+            return f'https://{sub}.bandcamp.com{resto.lower()}'
+        if len(b) > 3 and b in sub.replace('-', ''):
+            pagina = pagina or f'https://{sub}.bandcamp.com/'
+    return pagina
+
+
 def procurar(banda, disco):
     """Gasta 1 busca. Devolve o que conseguiu confirmar:
     c = página da banda no YouTube Music (uma faixa oficial cita este disco)
     p = playlist do disco no canal da própria banda
     v = vídeo com o disco completo
+    b = Bandcamp citado na descrição de um vídeo do disco ou da banda
     """
     b, ts, a = nrm(banda), titulos(disco), {}
     ids = [i['id']['videoId'] for i in api(
         'search', part='snippet', type='video', regionCode='BR', videoCategoryId=10, maxResults=50,
         publishedAfter='2025-11-01T00:00:00Z', q=f'{banda} {disco}')['items']]
     vids = api('videos', part='snippet', id=','.join(ids))['items'] if ids else []
-    canais = []
+    canais, textos = [], []
     for i in vids:
         s = i['snippet']
         t, canal, da_banda = nrm(s['title']), s['channelTitle'], mesmo_canal(s['channelTitle'], b)
@@ -80,6 +99,8 @@ def procurar(banda, disco):
             if 'c' not in a and da_banda and len(ls) > 2 and mesmo_disco(ls[2], ts):
                 a['c'] = s['channelId']
             continue
+        if da_banda or contem(t, b):
+            textos.append(s['description'])
         if da_banda and s['channelId'] not in canais:
             canais.append(s['channelId'])
         if 'v' not in a and re.search(r'\b(full|completo|complete)\b', t) and re.search(r'\b(album|disco|ep|demo)\b', t):
@@ -87,6 +108,9 @@ def procurar(banda, disco):
             ok = da_banda or (t.count(b) > 1 if b in ts else contem(t, b))
             if ok and any(contem(t, x) for x in ts):
                 a['v'] = i['id']
+    bc = bandcamp('\n'.join(textos), banda, disco)
+    if bc:
+        a['b'] = bc
     for c in canais[:2]:
         for p in api('playlists', part='snippet,contentDetails', channelId=c, maxResults=50)['items']:
             if 'p' not in a and b not in ts and p['contentDetails']['itemCount'] > 2 and mesmo_disco(p['snippet']['title'], ts):
@@ -116,12 +140,22 @@ def main():
             if not ({'m', 'c'} & set(links.get(r[0] + '|' + r[1], {}))) and feitas.get(r[0] + '|' + r[1], '') < corte]
     cont = collections.Counter()
     try:
+        # discos que já têm vídeo mas não têm Bandcamp: relê só as descrições (não gasta busca)
+        falta = [r for r in D if 'v' in links.get(r[0] + '|' + r[1], {}) and 'b' not in links[r[0] + '|' + r[1]]]
+        for n in range(0, len(falta), 50):
+            lote = {links[r[0] + '|' + r[1]]['v']: r for r in falta[n:n + 50]}
+            for i in api('videos', part='snippet', id=','.join(lote))['items']:
+                r = lote[i['id']]
+                bc = bandcamp(i['snippet']['description'], r[0], r[1])
+                if bc:
+                    links[r[0] + '|' + r[1]]['b'] = bc
+                    print('b   ', r[0], '-', r[1], bc)
         for r in fila[:limite]:
             k = r[0] + '|' + r[1]
             a = procurar(r[0], r[1])
             feitas[k] = hoje.isoformat()
             if a:
-                links.setdefault(k, {}).update(a)
+                links[k] = {**a, **links.get(k, {})}
             cont['com link' if a else 'sem link'] += 1
             print(f'{"".join(sorted(a)) or "-":4} {r[0]} - {r[1]}  {a or ""}')
     except SemCota:
