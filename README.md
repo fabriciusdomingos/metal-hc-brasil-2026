@@ -106,6 +106,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Connecting Pieces | Com Leandro Caçoilo, também do Viper |
 | Defecation of Putrid Blood | Também em Cascavel, PR |
 | Divulsor | Projeto de um músico só |
+| Dorsal Atlântica | Por enquanto, só achamos em CD |
 | Falchi | Projeto da guitarrista Jéssica Falchi (ex-Crypta), natural de Monte Alto |
 | Gennocyde | Também em Junqueiro, AL |
 | Gustavo Di Padua | Guitarrista solo (ex-Almah) |
