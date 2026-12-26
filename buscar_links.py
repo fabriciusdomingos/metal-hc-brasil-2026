@@ -1,7 +1,7 @@
 """Procura cada disco na busca oficial do YouTube e grava os links confirmados em links.json.
 
 Uso: YOUTUBE_API_KEY=... python3 buscar_links.py [limite]
-Grava "m" (playlist do álbum no YouTube Music) ou "v" (vídeo com o disco completo).
+Os campos gravados estão explicados em procurar(). O campo "m" (playlist do álbum no YouTube Music) é posto à mão.
 buscas.json guarda o que já foi procurado; quem não foi achado é tentado de novo após 30 dias.
 """
 import collections, datetime, json, os, re, sys, unicodedata, urllib.error, urllib.parse, urllib.request
@@ -52,39 +52,44 @@ def mesmo_canal(canal, banda):
     return c == banda or c in (banda + ' official', banda + ' oficial', banda + ' band', 'banda ' + banda)
 
 
-def dono(lista, banda):
-    """A maioria das faixas da playlist é do canal da própria banda?"""
-    it = api('playlistItems', part='snippet', playlistId=lista, maxResults=50)['items']
-    n = sum(mesmo_canal(i['snippet'].get('videoOwnerChannelTitle', ''), banda) for i in it)
-    return bool(it) and n * 2 > len(it)
+def mesmo_disco(texto, ts):
+    t = nrm(re.sub(r'^(Album|Álbum|EP|Single)\s+-\s+', '', texto))
+    return t in ts or nrm(re.sub(r'\([^)]*\)', '', texto)) in ts
 
 
 def procurar(banda, disco):
-    b, ts = nrm(banda), titulos(disco)
-    its = api('search', part='snippet', type='playlist,video', regionCode='BR', maxResults=25,
-              q=f'{banda} {disco}')['items']
-    for i in its:
-        pid = i['id'].get('playlistId', '')
-        t = re.sub(r'^(Album|Álbum|EP|Single)\s+-\s+', '', unescape(i['snippet']['title']))
-        if pid.startswith('OLAK5uy_') and nrm(t) in ts and dono(pid, b):
-            return {'m': pid}
-    for i in its:
-        vid, s = i['id'].get('videoId'), i['snippet']
-        t = nrm(unescape(s['title']))
-        if not vid or not re.search(r'\b(full|completo|complete)\b', t):
+    """Gasta 1 busca. Devolve o que conseguiu confirmar:
+    c = página da banda no YouTube Music (uma faixa oficial cita este disco)
+    p = playlist do disco no canal da própria banda
+    v = vídeo com o disco completo
+    """
+    b, ts, a = nrm(banda), titulos(disco), {}
+    ids = [i['id']['videoId'] for i in api(
+        'search', part='snippet', type='video', regionCode='BR', videoCategoryId=10, maxResults=50,
+        publishedAfter='2025-11-01T00:00:00Z', q=f'{banda} {disco}')['items']]
+    vids = api('videos', part='snippet', id=','.join(ids))['items'] if ids else []
+    canais = []
+    for i in vids:
+        s = i['snippet']
+        t, canal, da_banda = nrm(s['title']), s['channelTitle'], mesmo_canal(s['channelTitle'], b)
+        if canal.endswith(' - Topic'):
+            # descrição automática: "Provided to YouTube by ...", "Faixa · Banda", "Disco", ...
+            ls = [x.strip() for x in s['description'].split('\n') if x.strip()]
+            if 'c' not in a and da_banda and len(ls) > 2 and mesmo_disco(ls[2], ts):
+                a['c'] = s['channelId']
             continue
-        banda_ok = contem(t, b) or mesmo_canal(unescape(s['channelTitle']), b)
-        # disco homônimo: o nome precisa aparecer duas vezes, ou o canal ser da banda
-        if b in ts:
-            banda_ok = mesmo_canal(unescape(s['channelTitle']), b) or t.count(b) > 1
-        if banda_ok and any(contem(t, x) for x in ts):
-            return {'v': vid}
-    return None
-
-
-def unescape(s):
-    import html
-    return html.unescape(s)
+        if da_banda and s['channelId'] not in canais:
+            canais.append(s['channelId'])
+        if 'v' not in a and re.search(r'\b(full|completo|complete)\b', t) and re.search(r'\b(album|disco|ep|demo)\b', t):
+            # disco com o nome da banda: exige o canal dela ou o nome escrito duas vezes
+            ok = da_banda or (t.count(b) > 1 if b in ts else contem(t, b))
+            if ok and any(contem(t, x) for x in ts):
+                a['v'] = i['id']
+    for c in canais[:2]:
+        for p in api('playlists', part='snippet,contentDetails', channelId=c, maxResults=50)['items']:
+            if 'p' not in a and b not in ts and p['contentDetails']['itemCount'] > 2 and mesmo_disco(p['snippet']['title'], ts):
+                a['p'] = p['id']
+    return a
 
 
 def ler(f):
@@ -106,7 +111,7 @@ def main():
     hoje = datetime.date.today()
     corte = (hoje - datetime.timedelta(days=30)).isoformat()
     fila = [r for r in sorted(D, key=lambda r: -r[8])
-            if not ({'m', 'v'} & set(links.get(r[0] + '|' + r[1], {}))) and feitas.get(r[0] + '|' + r[1], '') < corte]
+            if not ({'m', 'c'} & set(links.get(r[0] + '|' + r[1], {}))) and feitas.get(r[0] + '|' + r[1], '') < corte]
     cont = collections.Counter()
     try:
         for r in fila[:limite]:
@@ -115,9 +120,8 @@ def main():
             feitas[k] = hoje.isoformat()
             if a:
                 links.setdefault(k, {}).update(a)
-            tipo = 'álbum' if a and 'm' in a else 'vídeo' if a else 'não achei'
-            cont[tipo] += 1
-            print(f'{tipo:10} {r[0]} - {r[1]}  {list(a.values())[0] if a else ""}')
+            cont['com link' if a else 'sem link'] += 1
+            print(f'{"".join(sorted(a)) or "-":4} {r[0]} - {r[1]}  {a or ""}')
     except SemCota:
         print('Acabou a cota de hoje. Continua na próxima vez.')
     finally:

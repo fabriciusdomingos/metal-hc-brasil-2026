@@ -815,10 +815,10 @@ const chips=()=>{const p=pool();$('st').innerHTML=['',...S].map(s=>`<button data
 const ufs=[...new Set(D.map(r=>r[6]))].sort((a,b)=>(!UF[a]-!UF[b])||(UF[a]||a).localeCompare(UF[b]||b,'pt'));
 $('uf').innerHTML='<option value="">Todos os estados</option>'+ufs.map(u=>`<option value="${u}">${UF[u]||u} (${cnt(6,u)})</option>`).join('');
 $('fm').innerHTML='<option value="">Todos os formatos</option>'+['Álbum','EP','Single','Ao vivo','EP ao vivo'].map(f=>`<option>${f}</option>`).join('');
-let LK={}; // links diretos por "banda|disco": m = playlist do álbum no YouTube Music, v = vídeo com o disco completo, b = página no Bandcamp
+let LK={}; // links diretos por "banda|disco": m = playlist do álbum no YouTube Music, c = página da banda no YouTube Music, p = playlist do disco no canal da banda, v = vídeo com o disco completo, b = página no Bandcamp
 const rel=r=>{const q=encodeURIComponent(r[0]+' '+r[1]),k=LK[r[0]+'|'+r[1]]||{};
- const a=[['YouTube Music',k.m?'https://music.youtube.com/playlist?list='+k.m:'https://music.youtube.com/search?q='+q],
-  ['YouTube',k.m?'https://www.youtube.com/playlist?list='+k.m:k.v?'https://www.youtube.com/watch?v='+k.v:'https://www.youtube.com/results?search_query='+q],
+ const a=[['YouTube Music',k.m?'https://music.youtube.com/playlist?list='+k.m:k.c?'https://music.youtube.com/channel/'+k.c:'https://music.youtube.com/search?q='+q],
+  ['YouTube',k.m||k.p?'https://www.youtube.com/playlist?list='+(k.m||k.p):k.v?'https://www.youtube.com/watch?v='+k.v:'https://www.youtube.com/results?search_query='+q],
   ['Bandcamp',k.b||'https://bandcamp.com/search?item_type=a&q='+q],
   ['Spotify','https://open.spotify.com/search/'+q]];
  return `<div class="r"><p class="d">${esc(r[1])} <span>· ${esc(r[2])}</span></p><div class="k">${a.map(([n,u])=>`<a href="${esc(u)}">${n}</a>`).join('')}</div></div>`};
