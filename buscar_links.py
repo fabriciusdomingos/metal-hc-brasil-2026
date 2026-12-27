@@ -56,7 +56,10 @@ def mesmo_canal(canal, banda):
 
 def mesmo_disco(texto, ts):
     t = nrm(re.sub(r'^(Album|Álbum|EP|Single)\s+-\s+', '', texto))
-    return t in ts or nrm(re.sub(r'\([^)]*\)', '', texto)) in ts
+    t2 = nrm(re.sub(r'\([^)]*\)', '', texto))
+    # compara também sem "EP" e sem "parte 1" no fim
+    corta = lambda x: re.sub(r'( ep| (pt|part|parte) (\d+|[iv]+))+$', '', x)
+    return bool({t, t2} & ts) or corta(t) in {corta(x) for x in ts}
 
 
 def slug(s):
@@ -85,6 +88,7 @@ def procurar(banda, disco):
     b = Bandcamp citado na descrição de um vídeo do disco ou da banda
     """
     b, ts, a = nrm(banda), titulos(disco), {}
+    b1 = nrm(banda.split(' & ')[0])  # em "Fulano & Banda", o canal costuma ser só do Fulano
     ids = [i['id']['videoId'] for i in api(
         'search', part='snippet', type='video', regionCode='BR', videoCategoryId=10, maxResults=50,
         publishedAfter='2025-11-01T00:00:00Z', q=f'{banda} {disco}')['items']]
@@ -92,7 +96,7 @@ def procurar(banda, disco):
     canais, textos = [], []
     for i in vids:
         s = i['snippet']
-        t, canal, da_banda = nrm(s['title']), s['channelTitle'], mesmo_canal(s['channelTitle'], b)
+        t, canal, da_banda = nrm(s['title']), s['channelTitle'], mesmo_canal(s['channelTitle'], b) or mesmo_canal(s['channelTitle'], b1)
         if canal.endswith(' - Topic'):
             # descrição automática: "Provided to YouTube by ...", "Faixa · Banda", "Disco", ...
             ls = [x.strip() for x in s['description'].split('\n') if x.strip()]
