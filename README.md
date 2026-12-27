@@ -120,7 +120,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Left Arm Jack | Projeto Brasil/Canadá/Alemanha |
 | Lufeh | Fundada por brasileiros, baseada em Los Angeles |
 | Luna’s Tangram | Projeto solo de Du Gama |
-| Mad Sneaks | Regravação em inglês do álbum de estreia, de 2012 |
+| Mad Sneaks | Regravação em inglês do álbum de estreia, de 2012. Só no Bandcamp e em CD |
 | Mãe Serpente | Da região do Vale do Aço |
 | Matanza Inc. | Formada por ex-integrantes do Matanza, do RJ |
 | Mental Autopsy | Também em Brasília, DF |
