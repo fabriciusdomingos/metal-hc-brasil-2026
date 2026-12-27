@@ -10,7 +10,7 @@ Atualizado em 27 de dezembro de 2026.
 
 - A ordem é alfabética por banda. Não é um ranking.
 - Estilo e origem vêm de sites, catálogos e, em alguns casos, só do resumo da busca. Nem sempre descrevem o disco de 2026.
-- Destaques: 228 lançamentos. Os outros 512 vieram da lista de álbuns e EPs brasileiros de 2026 do Metal Archives.
+- Destaques: 231 lançamentos. Os outros 512 vieram da lista de álbuns e EPs brasileiros de 2026 do Metal Archives.
 - O estilo e a cidade dessas bandas vêm do Metal Archives. Em parte delas, veio de uma cópia pública de novembro de 2024, cruzada pelo nome, então bandas homônimas podem ter o estilo trocado.
 - Podem existir erros e omissões. Correções são bem-vindas.
 
@@ -120,6 +120,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Icarus RPG | Projeto solo, feito para um RPG |
 | Indira Castillo | Ex-vocalista da Malvada |
 | Ivan Busic | Músico do Dr. Sin |
+| Karen Dió | Ex-vocalista da Violet Soda |
 | Krig | Hoje baseada em Deux-Montagnes, Canadá |
 | Lamúria Abissal | Também em Paulo Afonso, BA |
 | Left Arm Jack | Projeto Brasil/Canadá/Alemanha |
@@ -141,6 +142,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Self-Deceiver | Hoje baseada em Bogotá, Colômbia |
 | Sepultura | EP de despedida, após mais de 40 anos de carreira |
 | Storia | Também em São Paulo |
+| Straight Against Fall | Projeto luso-brasileiro do norte de Portugal |
 | Supremo Oculto | Também em Milton Keynes, Inglaterra |
 | Symphony Towers | Projeto de um músico só, hoje baseado em Bangkok |
 | The Voodoo Kitchen | Projeto Brasil/Irlanda |
