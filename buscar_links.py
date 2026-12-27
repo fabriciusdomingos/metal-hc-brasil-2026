@@ -51,7 +51,7 @@ def titulos(disco):
 def mesmo_canal(canal, banda):
     c = nrm(re.sub(r'\s+-\s+(Topic|Tema|Tópico)$', '', canal))
     nomes = [banda, 'banda ' + banda] + [banda + ' ' + x for x in (
-        'official', 'oficial', 'band', 'br', 'brasil', 'brazil', 'metal', 'thrash', 'death', 'black', 'doom', 'hardcore', 'hc', 'punk')]
+        'official', 'oficial', 'band', 'br', 'brasil', 'brazil', 'metal', 'heavy metal', 'hm', 'thrash', 'death', 'black', 'doom', 'hardcore', 'hc', 'punk')]
     return c.replace(' ', '') in [x.replace(' ', '') for x in nomes]
 
 

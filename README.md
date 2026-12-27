@@ -129,6 +129,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Nervosa | Hoje baseada em Trikala, Tessália, Grécia |
 | Opus Funebre | Hoje baseada em Portugal |
 | Pietà | No streaming, só 2 das 17 faixas; completo em CD |
+| Pulsar | Nas redes, Pulsar HM |
 | Ritualist | Da região metropolitana de Porto Alegre |
 | Self-Deceiver | Hoje baseada em Bogotá, Colômbia |
 | Sepultura | EP de despedida, após mais de 40 anos de carreira |
