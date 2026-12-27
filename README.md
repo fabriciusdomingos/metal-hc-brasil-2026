@@ -1,10 +1,10 @@
 # Metal e hardcore brasileiros de 2026
 
-Guia com 607 bandas e 739 lançamentos brasileiros de 2026 (álbuns, EPs, singles, splits, coletâneas e discos ao vivo), de metal, hardcore e estilos próximos. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
+Guia com 607 bandas e 739 lançamentos brasileiros de 2026 (álbuns, EPs, singles, splits, coletâneas e discos ao vivo), de metal, hardcore, punk e estilos próximos, como noise, post-rock e pós-punk. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
 
 **Site:** https://fabriciusdomingos.github.io/metal-hc-brasil-2026/
 
-Atualizado em 25 de dezembro de 2026.
+Atualizado em 27 de dezembro de 2026.
 
 ## Sobre a lista
 
