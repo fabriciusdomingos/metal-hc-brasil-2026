@@ -112,6 +112,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Gustavo Di Padua | Guitarrista solo (ex-Almah) |
 | Haru e a Corja | Antiga Corja!, mudou de nome em 2026 |
 | Hurricanes | Formada no RS, hoje radicada em São Paulo |
+| Icarus RPG | Projeto solo, feito para um RPG |
 | Indira Castillo | Ex-vocalista da Malvada |
 | Ivan Busic | Músico do Dr. Sin |
 | Krig | Hoje baseada em Deux-Montagnes, Canadá |
@@ -169,5 +170,5 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 
 - `index.html`: o site inteiro. Os dados ficam na lista `D`, no fim do arquivo, com um lançamento por linha.
 - `capa.png`: imagem da prévia do link.
-- `links.json`: links diretos já confirmados (YouTube Music e Bandcamp). Sem link direto, YouTube Music e YouTube abrem uma busca pela banda e pelo disco, e o Bandcamp não aparece. O Spotify é sempre uma busca.
+- `links.json`: links diretos já achados. No site, cada link tem um de três estilos: abre o disco, abre a página da banda ou abre uma busca. O estilo sai deste arquivo e muda sozinho quando um link entra. Sem link direto, YouTube Music, YouTube e Spotify abrem uma busca, e o Bandcamp não aparece.
 - `buscar_links.py` e `.github/workflows/links.yml`: rotina que procura os discos na busca oficial do YouTube (e o Bandcamp citado nas descrições dos vídeos) e grava os achados em `links.json`. `buscas.json` guarda o que já foi procurado.

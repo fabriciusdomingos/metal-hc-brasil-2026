@@ -60,7 +60,14 @@ select{width:100%;border:2px solid var(--ink);background:var(--bg);padding:0 8px
 h2{font-size:23px;overflow-wrap:anywhere}
 #l p{margin:3px 0 0}.d{font-weight:600}.m,.o{color:var(--mut);font-size:15px}
 .r{margin-top:6px}.r span{font-weight:400;color:var(--mut)}.pick .r span{color:#fff}summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600;color:var(--acc)}
-.k{display:flex;flex-wrap:wrap;gap:0 14px;font-size:15px}.k a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+.k{display:flex;flex-wrap:wrap;gap:0 8px;font-size:15px}.k a{min-height:44px;display:inline-flex;align-items:center;font-weight:600;text-decoration:none}
+:is(.k a,.lg li)>span{display:inline-flex;align-items:center;gap:6px;padding:5px 9px;border:2px solid transparent}
+:is(.k,.lg) svg{width:12px;height:12px;flex:none;fill:currentColor}:is(.k,.lg) .s svg{fill:none}
+:is(.k,.lg) .d>span{background:var(--red);border-color:var(--red);color:#fff}
+:is(.k,.lg) .p>span{border-color:var(--acc);color:var(--acc)}
+:is(.k,.lg) .s>span{color:var(--mut);padding-inline:3px}.k .s>span{text-decoration:underline dotted;text-underline-offset:4px;font-weight:400}
+.pick .k .d>span{background:#fff;border-color:#fff;color:#b3001b}.pick .k .p>span{border-color:#fff;color:#fff}.pick .k .s>span{color:#fff}
+#lg{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px}#lg li{font-weight:400;display:flex;align-items:center;gap:8px}#lg li>span{width:32px;justify-content:center;padding:5px 0}
 .pick{background:var(--red);color:#fff;padding:16px!important;margin-bottom:12px;border:0!important;grid-column:1/-1}
 .pick :is(.m,.o,a){color:#fff}
 #no{padding:30px 0}
@@ -68,6 +75,7 @@ footer{margin-top:40px;background:#141111;color:#f4efec;padding:28px 0 40px}
 footer h3{font-size:24px}footer a{color:#ff9a9f}footer p{max-width:68ch}
 footer .f{display:flex;flex-wrap:wrap;gap:4px 20px}footer .f a{min-height:44px;display:inline-flex;align-items:center}
 </style>
+<ul id="lg" class="lg" aria-label="O que cada link abre"></ul>
 <ul id="l"></ul><p id="no" hidden>Nenhum disco com esses filtros. Tente tirar o estado ou limpar tudo.</p>
 </main>
 <footer><div class="in"><h3 id="sobre" tabindex="-1">Sobre a lista</h3>
@@ -75,7 +83,7 @@ footer .f{display:flex;flex-wrap:wrap;gap:4px 20px}footer .f a{min-height:44px;d
 <p>Estilo e origem vêm de sites e catálogos de metal e podem ter erros, ainda mais em bandas de mesmo nome. Quando não achamos estilo, cidade ou estado, o campo não aparece. Há 2 lançamentos sem estilo, quase todos de bandas pequenas ou novas.</p>
 <p>Nomes e títulos estão como foram lançados, e alguns são bem pesados. A lista não é uma recomendação das ideias de cada banda.</p>
 <p id="ns"><strong>Sem espaço para neonazismo.</strong> Bandas neonazistas ou com qualquer tipo de apologia ao nazismo foram excluídas da lista. Discos lançados por selos ligados ao NSBM (black metal neonazista) também ficam de fora, mesmo quando não encontramos apologia da própria banda. Se você perceber alguma que passou pelo filtro, por favor avise quem te mandou este link ou <a href="https://github.com/fabriciusdomingos/metal-hc-brasil-2026/issues">escreva aqui</a>, que ela será removida.</p>
-<p>Os botões abrem uma busca pelo nome da banda e do disco, então confira se o resultado é a banda certa.</p>
+<p>Os links têm três estilos, explicados no topo da lista: os que abrem direto no disco, os que abrem a página da banda e os que fazem uma busca pelo nome. Todo dia uma rotina procura novos links diretos, e as buscas vão sendo trocadas por eles. A maioria foi achada automaticamente, então avise se algum abrir a banda errada.</p>
 <p>Atualizada em 25 de dezembro de 2026. Fontes principais:</p>
 <div class="f"><a href="https://www.metal-archives.com/">Metal Archives</a><a href="https://roadiecrew.com/melhores-de-2026/">Roadie Crew</a><a href="https://www.mundometalbr.com/21-bandas-brasileiras-que-mandaram-muito-bem-em-2026/">Mundo Metal</a><a href="https://headbangersbr.com/20-excelentes-albuns-e-eps-de-bandas-brasileiras-de-rock-e-heavy-metal-lancados-em-2026/">Headbangers BR</a><a href="https://whiplash.net/materias/news_664/386060-melhores2026.html">Whiplash</a><a href="https://osubsolo.com/cinco-albuns-conceituais-do-metal-nacional-lancados-em-2026">O SubSolo</a><a href="https://www.spirit-of-metal.com/en/bands/Brazil/2">Spirit of Metal</a></div></div></footer>
 <script>{
@@ -370,7 +378,7 @@ const D=[
 ["Humatha", "Praecones Ultimi Spiritus", "EP", "Death e doom", "Death/grindcore", "Euclides da Cunha", "BA", "", 0],
 ["Humuboros", "Humuboros", "Álbum", "Black e pagan", "Black", "Salvador", "BA", "", 0],
 ["Hurricanes", "Freedom", "Álbum", "Hard rock, stoner e rock", "Blues rock", "Não informado", "RS", "Formada no RS, hoje radicada em São Paulo", 1],
-["Icarus", "Defeating Ragnarok", "EP", "Heavy e power", "Power", "Não informado", "GO", "", 1],
+["Icarus RPG", "Defeating Ragnarok", "EP", "Heavy e power", "Power", "Não informado", "GO", "Projeto solo, feito para um RPG", 1],
 ["Ignis Requiem", "Ignis Requiem", "Álbum", "Heavy e power", "Heavy/power", "Curitiba", "PR", "", 0],
 ["Imflawed", "Rise of Evil", "EP", "Thrash, groove e crossover", "Groove/thrash", "Recife", "PE", "", 0],
 ["Inconstante", "Lugar Vazio...", "EP", "Black e pagan", "Black depressivo", "Não informado", "SP", "", 0],
@@ -814,13 +822,22 @@ const chips=()=>{const p=pool();$('st').innerHTML=['',...S].map(s=>`<button data
 const ufs=[...new Set(D.map(r=>r[6]))].sort((a,b)=>(!UF[a]-!UF[b])||(UF[a]||a).localeCompare(UF[b]||b,'pt'));
 $('uf').innerHTML='<option value="">Todos os estados</option>'+ufs.map(u=>`<option value="${u}">${UF[u]||u} (${cnt(6,u)})</option>`).join('');
 $('fm').innerHTML='<option value="">Todos os formatos</option>'+['Álbum','EP','Single','Ao vivo','EP ao vivo'].map(f=>`<option>${f}</option>`).join('');
-let LK={}; // links diretos por "banda|disco": m = playlist do álbum no YouTube Music, c = página da banda no YouTube Music, p = playlist do disco no canal da banda, v = vídeo com o disco completo, b = página no Bandcamp
+// links por "banda|disco". Abrem o disco: m = playlist do álbum no YouTube Music, p = playlist no YouTube, v = vídeo com o disco completo, s = álbum no Spotify
+// Abrem a página da banda: c = YouTube Music, y = canal no YouTube (projeto). b = Bandcamp, do disco ou da banda. x = 1 esconde as buscas
+let LK={};
+const IC={d:'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>',
+ p:'<svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="3.2" r="2.6"/><path d="M1 12a5 5 0 0 1 10 0z"/></svg>',
+ s:'<svg viewBox="0 0 12 12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="5" cy="5" r="3.6"/><path d="M8 8l3.4 3.4"/></svg>'};
+const TX={d:'abre o disco',p:'abre a página da banda',s:'abre uma busca'};
+// t: d = disco, p = página da banda, s = busca
+const bt=([n,u,t])=>`<a class="${t}" href="${esc(u)}" aria-label="${n}, ${TX[t]}"><span>${IC[t]}${n}</span></a>`;
 const rel=r=>{const q=encodeURIComponent(r[0]+' '+r[1]),k=LK[r[0]+'|'+r[1]]||{};
- const a=[['YouTube Music',k.m?'https://music.youtube.com/playlist?list='+k.m:k.c?'https://music.youtube.com/channel/'+k.c:'https://music.youtube.com/search?q='+q],
-  ['YouTube',k.m||k.p?'https://www.youtube.com/playlist?list='+(k.p||k.m):k.v?'https://www.youtube.com/watch?v='+k.v:'https://www.youtube.com/results?search_query='+q],
-  ...(k.b?[['Bandcamp',k.b]]:[]), // só com link direto confirmado
-  ['Spotify','https://open.spotify.com/search/'+q]];
- return `<div class="r"><p class="d">${esc(r[1])} <span>· ${esc(r[2])}</span></p><div class="k">${a.map(([n,u])=>`<a href="${esc(u)}">${n}</a>`).join('')}</div></div>`};
+ const a=[k.m?['YouTube Music','https://music.youtube.com/playlist?list='+k.m,'d']:k.c?['YouTube Music','https://music.youtube.com/channel/'+k.c,'p']:['YouTube Music','https://music.youtube.com/search?q='+q,'s'],
+  k.p||k.m?['YouTube','https://www.youtube.com/playlist?list='+(k.p||k.m),'d']:k.v?['YouTube','https://www.youtube.com/watch?v='+k.v,'d']:k.y?['YouTube do projeto',k.y,'p']:['YouTube','https://www.youtube.com/results?search_query='+q,'s'],
+  ...(k.b?[['Bandcamp',k.b,/\/(album|track)\//.test(k.b)?'d':'p']]:[]), // só com link direto confirmado
+  k.s?['Spotify','https://open.spotify.com/album/'+k.s,'d']:['Spotify','https://open.spotify.com/search/'+q,'s']].filter(z=>!k.x||z[2]!=='s');
+ return `<div class="r"><p class="d">${esc(r[1])} <span>· ${esc(r[2])}</span></p><div class="k">${a.map(bt).join('')}</div></div>`};
+$('lg').innerHTML=[['d','Abre direto no disco'],['p','Abre a página da banda'],['s','Abre uma busca: confira se é a banda certa']].map(([t,x])=>`<li class="${t}"><span>${IC[t]}</span>${x}</li>`).join('');
 const card=(g,p)=>{const r=g[0];
  const loc=[r[5]!==NI&&r[5],r[6]!==NI&&r[6]!=='Não confirmado'&&(r[5]===NI?UF[r[6]]||r[6]:r[6])].filter(Boolean).join(', ');
  const sub=r[4]!==NI?r[4]:r[3]!=='Não encontrado'?r[3]:'',m=[sub,loc].filter(Boolean).map(esc).join(' · ');

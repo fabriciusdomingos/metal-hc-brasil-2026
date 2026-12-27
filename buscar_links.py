@@ -1,7 +1,8 @@
 """Procura cada disco na busca oficial do YouTube e grava os links confirmados em links.json.
 
 Uso: YOUTUBE_API_KEY=... python3 buscar_links.py [limite]
-Os campos gravados estão explicados em procurar(). O campo "m" (playlist do álbum no YouTube Music) é posto à mão.
+Os campos gravados estão explicados em procurar(). Os campos "m" (playlist do álbum no YouTube Music), "s" (álbum no Spotify), "y" (canal no YouTube)
+e "x" (esconde as buscas) são postos à mão.
 buscas.json guarda o que já foi procurado; quem não foi achado é tentado de novo após 10 dias.
 """
 import collections, datetime, json, os, re, sys, unicodedata, urllib.error, urllib.parse, urllib.request
@@ -141,7 +142,7 @@ def main():
     hoje = datetime.date.today()
     corte = (hoje - datetime.timedelta(days=10)).isoformat()
     fila = [r for r in sorted(D, key=lambda r: (r[0] + '|' + r[1] in feitas, -r[8]))
-            if not ({'m', 'c'} & set(links.get(r[0] + '|' + r[1], {}))) and feitas.get(r[0] + '|' + r[1], '') < corte]
+            if not ({'m', 'c', 's'} & set(links.get(r[0] + '|' + r[1], {}))) and feitas.get(r[0] + '|' + r[1], '') < corte]
     cont = collections.Counter()
     try:
         # discos que já têm vídeo mas não têm Bandcamp: relê só as descrições (não gasta busca)
