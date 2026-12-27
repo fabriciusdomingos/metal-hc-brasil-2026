@@ -1,6 +1,6 @@
 # Metal e hardcore brasileiros de 2026
 
-Guia com 585 bandas e 717 lançamentos brasileiros de 2026 (álbuns, EPs, singles e discos ao vivo), de metal, hardcore e estilos próximos. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
+Guia com 607 bandas e 739 lançamentos brasileiros de 2026 (álbuns, EPs, singles, splits, coletâneas e discos ao vivo), de metal, hardcore e estilos próximos. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
 
 **Site:** https://fabriciusdomingos.github.io/metal-hc-brasil-2026/
 
@@ -10,7 +10,7 @@ Atualizado em 25 de dezembro de 2026.
 
 - A ordem é alfabética por banda. Não é um ranking.
 - Estilo e origem vêm de sites, catálogos e, em alguns casos, só do resumo da busca. Nem sempre descrevem o disco de 2026.
-- Destaques: 204 lançamentos. Os outros 513 vieram da lista de álbuns e EPs brasileiros de 2026 do Metal Archives.
+- Destaques: 228 lançamentos. Os outros 511 vieram da lista de álbuns e EPs brasileiros de 2026 do Metal Archives.
 - O estilo e a cidade dessas bandas vêm do Metal Archives. Em parte delas, veio de uma cópia pública de novembro de 2024, cruzada pelo nome, então bandas homônimas podem ter o estilo trocado.
 - Podem existir erros e omissões. Correções são bem-vindas.
 
@@ -27,7 +27,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Campo | O que significa |
 | --- | --- |
 | Banda e disco | Nomes como aparecem nas fontes |
-| Formato | Álbum, EP, Single, Ao vivo ou EP ao vivo |
+| Formato | Álbum, EP, Single, Ao vivo, EP ao vivo, Split ou Coletânea |
 | Estilo | Grupo amplo, feito para filtrar |
 | Subestilo | Descrição mais específica, conforme as fontes |
 | Cidade e estado | "Não informado" quando a fonte não diz. "Internacional" para projetos divididos entre países ou baseados fora do Brasil |
@@ -38,33 +38,33 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 
 | Estilo | Lançamentos |
 | --- | ---: |
-| Black e pagan | 293 |
-| Death e doom | 172 |
+| Black e pagan | 294 |
+| Death e doom | 181 |
 | Thrash, groove e crossover | 82 |
+| Prog, moderno e experimental | 57 |
 | Heavy e power | 55 |
-| Prog, moderno e experimental | 52 |
-| Hard rock, stoner e rock | 38 |
-| Hardcore e punk | 23 |
+| Hard rock, stoner e rock | 40 |
+| Hardcore e punk | 28 |
 | Não encontrado | 2 |
 
 ## Lançamentos por estado
 
 | Estado | Lançamentos |
 | --- | ---: |
-| SP | 228 |
-| Não informado | 98 |
-| RS | 57 |
+| SP | 242 |
+| Não informado | 99 |
+| RS | 59 |
 | RJ | 52 |
+| PR | 51 |
 | MG | 50 |
-| PR | 49 |
 | BA | 34 |
 | DF | 25 |
 | SC | 17 |
 | PA | 15 |
+| CE | 15 |
 | GO | 14 |
 | PE | 14 |
-| CE | 13 |
-| ES | 9 |
+| ES | 10 |
 | PB | 9 |
 | RN | 7 |
 | Internacional | 5 |
@@ -83,16 +83,19 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 
 | Formato | Lançamentos |
 | --- | ---: |
-| Álbum | 366 |
-| EP | 343 |
+| Álbum | 376 |
+| EP | 350 |
 | Ao vivo | 5 |
+| EP ao vivo | 2 |
+| Split | 2 |
 | Single | 2 |
-| EP ao vivo | 1 |
+| Coletânea | 2 |
 
 ## Observações sobre bandas
 
 | Banda | Observação |
 | --- | --- |
+| A Luz Vermelha | Músico brasileiro radicado em Lisboa |
 | Abductions | Hoje baseada em Tenerife, Espanha |
 | Abyssal Forest | Hoje baseada na Bélgica |
 | Àlfar Quest | Projeto Brasil/EUA/Europa |
@@ -103,6 +106,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Basta | Com ex-integrantes do Uganga |
 | Bleak Serenity | Também na Bahia |
 | Brother Against Brother | Projeto com os vocalistas Renan Zonta e Nando Fernandes |
+| Clima Terrível | Integrantes divididos entre Brasil e Portugal |
 | Confessori | Primeiro álbum solo do baterista Ricardo Confessori (ex-Angra e Shaman) |
 | Connecting Pieces | Com Leandro Caçoilo, também do Viper |
 | Defecation of Putrid Blood | Também em Cascavel, PR |
@@ -121,6 +125,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Left Arm Jack | Projeto Brasil/Canadá/Alemanha |
 | Lufeh | Fundada por brasileiros, baseada em Los Angeles |
 | Luna’s Tangram | Projeto solo de Du Gama |
+| Macaco Bong | Banda formada em Cuiabá |
 | Mad Sneaks | Regravação em inglês do álbum de estreia, de 2012. Só no Bandcamp e em CD |
 | Mãe Serpente | Da região do Vale do Aço |
 | Maestrick | EP de covers saindo aos poucos; por enquanto, só “This Is Halloween” |
@@ -131,6 +136,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Opus Funebre | Hoje baseada em Portugal |
 | Pietà | No streaming, só 2 das 17 faixas; completo em CD |
 | Pulsar | Nas redes, Pulsar HM |
+| Putrefacta | Reúne faixas lançadas em splits |
 | Ritualist | Da região metropolitana de Porto Alegre |
 | Self-Deceiver | Hoje baseada em Bogotá, Colômbia |
 | Sepultura | EP de despedida, após mais de 40 anos de carreira |
@@ -139,6 +145,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Symphony Towers | Projeto de um músico só, hoje baseado em Bangkok |
 | The Voodoo Kitchen | Projeto Brasil/Irlanda |
 | Themalefik | Hoje baseada em Nagoya, Japão |
+| Throe | Projeto solo de Vina Castro, da Huey |
 | Tito Falaschi | Ex-Symbols |
 | Trompas | Banda de Wally, ex-CPM 22; dividida entre São Paulo e Porto Alegre |
 | Varado | Duo de Anderson Foca e Fabrício Nobre |
@@ -167,6 +174,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 - [Deck: Haru e a Corja, Devorar](https://www.deckdisc.com.br/discos/haru-e-a-corja-devorar/)
 - [Haru e a Corja, Quem Paga? (Tenho Mais Discos Que Amigos)](https://www.tenhomaisdiscosqueamigos.com/2026/12/11/haru-e-a-corja-indignacao-social-single-quem-paga-video/)
 - [Basta, Manual para Dias Estranhos (Rato de Show)](https://www.ratodeshow.com.br/basta-lanca-o-ep-de-estreia-manual-para-dias-estranhos)
+- [Subsensor, de Elson Barbosa](https://subsensor.substack.com/): as 47 edições de lançamentos de 2026 e o [top 50 do ano](https://subsensor.substack.com/p/top-50-favoritos-de-2026)
 - [Encyclopaedia Metallum: The Metal Archives](https://www.metal-archives.com/), busca de álbuns e EPs do Brasil em 2026, com estilo e cidade
 - [Metal Catalog](https://plasticfactorywastaken.github.io/metal-archives-catalog/), com dados do [Kaggle](https://www.kaggle.com/datasets/guimacrlh/every-metal-archives-band-october-2024): estilos das bandas
 

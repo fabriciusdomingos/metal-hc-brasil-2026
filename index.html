@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <title>Metal e HC brasileiros 2026</title>
-<meta name="description" content="585 bandas e 717 lançamentos, entre discos, EPs, singles e ao vivos. Filtre por estilo e estado e saia ouvindo.">
+<meta name="description" content="607 bandas e 739 lançamentos, entre discos, EPs, singles e ao vivos. Filtre por estilo e estado e saia ouvindo.">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Metal e hardcore brasileiros de 2026"><meta property="og:description" content="585 bandas e 717 lançamentos, entre discos, EPs, singles e ao vivos. Filtre por estilo e estado e saia ouvindo.">
+<meta property="og:title" content="Metal e hardcore brasileiros de 2026"><meta property="og:description" content="607 bandas e 739 lançamentos, entre discos, EPs, singles e ao vivos. Filtre por estilo e estado e saia ouvindo.">
 <meta property="og:url" content="https://fabriciusdomingos.github.io/metal-hc-brasil-2026/"><meta property="og:image" content="https://fabriciusdomingos.github.io/metal-hc-brasil-2026/capa.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -28,7 +28,7 @@ header p{margin:8px 0 0;max-width:60ch}
 #ir{color:#fff;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
 .spk{display:block;width:100%;height:20px;background:var(--bg)}
 </style>
-<header><div class="in"><h1>Metal e hardcore brasileiros de 2026</h1><p>585 bandas, 717 lançamentos: álbuns, EPs, singles e ao vivos. Não sabe por onde começar? Toque em Destaques.</p><a id="ir" href="#sobre">Sobre a lista</a></div></header>
+<header><div class="in"><h1>Metal e hardcore brasileiros de 2026</h1><p>607 bandas, 739 lançamentos: álbuns, EPs, singles e ao vivos. Não sabe por onde começar? Toque em Destaques.</p><a id="ir" href="#sobre">Sobre a lista</a></div></header>
 <svg class="spk" aria-hidden="true"><defs><pattern id="s" width="24" height="20" patternUnits="userSpaceOnUse"><path d="M0 0H24L12 19Z" fill="#b3001b"/><path d="M12 0H24L12 19Z" fill="#7d0013"/></pattern></defs><rect width="100%" height="20" fill="url(#s)"/></svg>
 <style>
 .bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:2px solid var(--ink);padding:10px 0}
@@ -48,7 +48,7 @@ select{width:100%;border:2px solid var(--ink);background:var(--bg);padding:0 8px
 </style>
 <div class="bar"><div class="in">
 <input id="q" type="search" placeholder="Buscar banda, disco ou cidade" aria-label="Buscar banda, disco ou cidade" autocomplete="off">
-<div id="sel" role="group" aria-label="Seleção"><button data-d="">Tudo (717)</button><button data-d="1">Destaques (204)</button></div>
+<div id="sel" role="group" aria-label="Seleção"><button data-d="">Tudo (739)</button><button data-d="1">Destaques (228)</button></div>
 <div id="st" role="group" aria-label="Estilo"></div>
 <div class="two"><select id="uf" aria-label="Estado"></select><select id="fm" aria-label="Formato"></select></div>
 </div></div>
@@ -79,7 +79,7 @@ footer .f{display:flex;flex-wrap:wrap;gap:4px 20px}footer .f a{min-height:44px;d
 <ul id="l"></ul><p id="no" hidden>Nenhum disco com esses filtros. Tente tirar o estado ou limpar tudo.</p>
 </main>
 <footer><div class="in"><h3 id="sobre" tabindex="-1">Sobre a lista</h3>
-<p>A ordem é alfabética, não é ranking. Destaques são os 204 lançamentos que saíram em listas de revistas e sites ou foram indicados por amigos. O resto vem da lista de álbuns e EPs brasileiros do Metal Archives.</p>
+<p>A ordem é alfabética, não é ranking. Destaques são os 228 lançamentos que saíram em listas de revistas e sites ou foram indicados por amigos. O resto vem da lista de álbuns e EPs brasileiros do Metal Archives.</p>
 <p>Estilo e origem vêm de sites e catálogos de metal e podem ter erros, ainda mais em bandas de mesmo nome. Quando não achamos estilo, cidade ou estado, o campo não aparece. Há 2 lançamentos sem estilo, quase todos de bandas pequenas ou novas.</p>
 <p>Nomes e títulos estão como foram lançados, e alguns são bem pesados. A lista não é uma recomendação das ideias de cada banda.</p>
 <p id="ns"><strong>Sem espaço para neonazismo.</strong> Bandas neonazistas ou com qualquer tipo de apologia ao nazismo foram excluídas da lista. Discos lançados por selos ligados ao NSBM (black metal neonazista) também ficam de fora, mesmo quando não encontramos apologia da própria banda. Se você perceber alguma que passou pelo filtro, por favor avise quem te mandou este link ou <a href="https://github.com/fabriciusdomingos/metal-hc-brasil-2026/issues">escreva aqui</a>, que ela será removida.</p>
@@ -89,7 +89,9 @@ footer .f{display:flex;flex-wrap:wrap;gap:4px 20px}footer .f a{min-height:44px;d
 <script>{
 // banda, disco, formato, estilo, subestilo, cidade, estado, observação, destaque (1 ou 0)
 const D=[
+["A Cabeça da Tua Mãe na Airfryer", "Necrofilia de Simone", "EP ao vivo", "Death e doom", "Noise/doom/grind", "Porto Alegre", "RS", "", 1],
 ["A Dead Poem", "Scars of Divine Rebellion", "Álbum", "Black e pagan", "Doom/black/gótico", "Nova Friburgo", "RJ", "", 0],
+["A Luz Vermelha", "O Longo Caminho Para a Irrelevância Fica Melhor Quando Você Mente", "Álbum", "Hardcore e punk", "Pós-hardcore", "Não informado", "Não informado", "Músico brasileiro radicado em Lisboa", 1],
 ["A Última Theoria", "Não Existe Cura", "Álbum", "Prog, moderno e experimental", "Metal alternativo", "Não informado", "GO", "", 1],
 ["Abbyzm", "Drowned in the Abyss", "EP", "Black e pagan", "Black", "Não informado", "Não informado", "", 0],
 ["Abductions", "The Experiment", "Álbum", "Black e pagan", "Black/death", "Porto Alegre", "RS", "Hoje baseada em Tenerife, Espanha", 0],
@@ -147,7 +149,7 @@ const D=[
 ["Ballburya", "Ballburya", "Álbum", "Prog, moderno e experimental", "Metal alternativo", "São Paulo", "SP", "", 1],
 ["Basta", "Manual para Dias Estranhos", "EP", "Hardcore e punk", "Hardcore melódico/skate punk", "Araguari e Uberlândia", "MG", "Com ex-integrantes do Uganga", 1],
 ["Basttardz", "Tramas & Traumas", "Álbum", "Hardcore e punk", "Hardcore com hip hop", "São Luís", "MA", "", 1],
-["Bebê Feio", "Tragédia", "Álbum", "Death e doom", "Death/doom/sludge/hardcore", "Não informado", "SP", "", 1],
+["Bebê Feio", "Tragédia", "Álbum", "Death e doom", "Death/doom/sludge/hardcore", "São Paulo", "SP", "", 1],
 ["Behavior", "Thanatomorphose", "EP", "Death e doom", "Death", "Salvador", "BA", "", 0],
 ["Bellicus Daemoniacus", "Ápices do Proibido", "Álbum", "Black e pagan", "Black", "Campos dos Goytacazes", "RJ", "", 0],
 ["Bestial Decay", "Under a Pale Moon", "Álbum", "Black e pagan", "Black/death", "Uberlândia", "MG", "", 0],
@@ -186,10 +188,12 @@ const D=[
 ["Carste", "Carste", "EP", "Death e doom", "Death", "Não informado", "SP", "", 0],
 ["Castle Guide", "Go for the Truth", "Álbum", "Heavy e power", "Power progressivo", "Não informado", "PR", "", 0],
 ["Catacomb Voices", "Rotten Flesh", "Álbum", "Black e pagan", "Black", "São Paulo", "SP", "", 0],
+["Cáustico", "Banzeiro", "Álbum", "Hardcore e punk", "Noise punk", "Jundiaí", "SP", "", 1],
 ["Ceifador", "666 Metal", "EP", "Thrash, groove e crossover", "Thrash", "Sorocaba", "SP", "", 0],
 ["Ceifador", "Shortcuts to Hell", "EP", "Thrash, groove e crossover", "Thrash", "Sorocaba", "SP", "", 0],
 ["Ceifador", "Filth Evil Primitive Metal", "Álbum", "Thrash, groove e crossover", "Thrash", "Sorocaba", "SP", "", 0],
 ["Ceifador", "Preface to Mortem Part ll", "EP", "Thrash, groove e crossover", "Thrash", "Sorocaba", "SP", "", 0],
+["Cerne", "Cerne", "Álbum", "Prog, moderno e experimental", "Harsh noise", "São Paulo", "SP", "", 1],
 ["Chakal", "So Good to See You Die!", "Álbum", "Thrash, groove e crossover", "Groove/thrash", "Belo Horizonte", "MG", "", 0],
 ["Chaos Synopsis", "Unforgotten Shadows", "EP", "Thrash, groove e crossover", "Thrash/death", "São José dos Campos", "SP", "", 0],
 ["Chevalier", "L’angoisse de la nature", "Álbum", "Black e pagan", "Black", "Abreu e Lima", "PE", "", 0],
@@ -199,6 +203,7 @@ const D=[
 ["Cineral Tyranny", "Nuclear Massacre", "Álbum", "Thrash, groove e crossover", "Thrash", "Belém", "PA", "", 0],
 ["Cinzas", "Cinzas", "EP", "Death e doom", "Death/grindcore", "Recife", "PE", "", 0],
 ["Cinzëro", "6 Trax", "EP", "Não encontrado", "Não informado", "Não informado", "RJ", "", 0],
+["Clima Terrível", "Entre Portos", "Álbum", "Hardcore e punk", "Pós-hardcore/noise rock", "Vitória", "ES", "Integrantes divididos entre Brasil e Portugal", 1],
 ["Cold Mold", "Ghost Enemy", "Álbum", "Hardcore e punk", "Hardcore", "Curitiba", "PR", "", 1],
 ["Coldwinter", "Where Memories Drowning", "Álbum", "Death e doom", "Doom/death melódico", "São Paulo", "SP", "", 1],
 ["Confessori", "Realm Breaker", "Álbum", "Heavy e power", "Não informado", "São Paulo", "SP", "Primeiro álbum solo do baterista Ricardo Confessori (ex-Angra e Shaman)", 1],
@@ -230,6 +235,7 @@ const D=[
 ["Deafkids", "Cicatrizes do Futuro", "Álbum", "Prog, moderno e experimental", "Experimental/industrial", "Volta Redonda", "RJ", "", 1],
 ["Deathgeist", "Underworld", "Álbum", "Thrash, groove e crossover", "Thrash", "São Paulo", "SP", "", 1],
 ["Deathraiser", "Forged in Hatred", "Álbum", "Thrash, groove e crossover", "Thrash", "Leopoldina", "MG", "", 1],
+["Deb and the Mentals", "Stuck", "EP", "Hardcore e punk", "Punk/hardcore", "São Paulo", "SP", "", 1],
 ["Deceptacon", "Infernia", "EP", "Prog, moderno e experimental", "Death/nu metal", "Foz do Iguaçu", "PR", "", 0],
 ["Decrépito", "Decrépito", "EP", "Black e pagan", "Black/thrash", "Osasco", "SP", "", 0],
 ["Defacer", "Tales from Ancient Lands", "EP", "Black e pagan", "Black/doom", "Belo Horizonte", "MG", "", 0],
@@ -255,6 +261,7 @@ const D=[
 ["Divulsor", "Abysm", "Álbum", "Death e doom", "Death", "Curitiba", "PR", "Projeto de um músico só", 1],
 ["Domminus Infernalium", "Domminus Infernalium", "EP", "Black e pagan", "Black", "Manaus", "AM", "", 0],
 ["Doom of Death", "Valley of Shadows", "EP", "Death e doom", "Doom épico", "Não informado", "CE", "", 0],
+["Doomantra / Äutolesão", "Lodo", "Split", "Death e doom", "Sludge/doom", "Erechim e Passo Fundo", "RS", "", 1],
 ["Doomhammer Death Division", "Ministério da Desgraça", "EP", "Black e pagan", "Black", "Não informado", "Não informado", "", 0],
 ["Dorsal Atlântica", "Misere Nobilis", "Álbum", "Thrash, groove e crossover", "Thrash", "Rio de Janeiro", "RJ", "Por enquanto, só achamos em CD", 1],
 ["Draco Ignis Luciferi", "Verba Ignis Gladius Mortis", "Álbum", "Black e pagan", "Black", "Botucatu", "SP", "", 0],
@@ -300,7 +307,8 @@ const D=[
 ["Fallen Spell", "Ausência Suspensa", "EP", "Black e pagan", "Black", "Não informado", "Não informado", "", 0],
 ["Fallen Spell", "Devorado Pela Penumbra da Noite", "Álbum", "Black e pagan", "Black", "Não informado", "Não informado", "", 0],
 ["Final Age", "Tinnitus", "Álbum", "Heavy e power", "Power", "Recife", "PE", "", 1],
-["Finis Hominis", "De Natura Horroris", "Álbum", "Death e doom", "Sludge", "Não informado", "SP", "", 0],
+["Finis Hominis", "De Natura Horroris", "Álbum", "Death e doom", "Sludge", "São Paulo", "SP", "", 1],
+["Fissura", "O Contemporâneo", "EP", "Death e doom", "Sludge", "Cascavel", "PR", "", 1],
 ["Flor de Fumo", "...May the Flower Be Smoked...", "Álbum", "Hard rock, stoner e rock", "Stoner psicodélico/doom", "Londrina", "PR", "", 0],
 ["Fohatt", "Vernal Quietude", "Álbum", "Death e doom", "Doom", "Curitiba", "PR", "", 1],
 ["Follows Strong", "Afterus", "EP", "Death e doom", "Doom atmosférico", "Não informado", "RS", "", 0],
@@ -309,6 +317,7 @@ const D=[
 ["Frattura", "Frattura", "EP", "Thrash, groove e crossover", "Death/thrash/hardcore", "Mogi das Cruzes", "SP", "", 0],
 ["Freak Maniacs", "O Lado Negro da Perversão", "EP", "Death e doom", "Goregrind", "Não informado", "SP", "", 0],
 ["Funeral", "MBWA", "Álbum", "Black e pagan", "Black/death/thrash", "Curitiba", "PR", "", 0],
+["Funeral Elétrico", "Inquietude & Cegueira", "EP", "Death e doom", "Doom/sludge", "Mogi Guaçu", "SP", "", 1],
 ["Funeral Fuzz", "Unclaimed", "EP", "Hard rock, stoner e rock", "Stoner/rock", "Candeias", "MG", "", 0],
 ["Funeral Mágico", "Duendes & Escamados", "Álbum", "Death e doom", "Doom psicodélico/stoner/rock", "Viamão", "RS", "", 0],
 ["Funesto", "Where Tears Fall Upon the Cold Gravestone", "Álbum", "Black e pagan", "Black depressivo", "Aracruz", "ES", "", 1],
@@ -328,6 +337,7 @@ const D=[
 ["Goat Holocaust", "Fobia, Desespero e Morte", "Álbum", "Black e pagan", "Black cru/speed/crust", "Não informado", "Não informado", "", 0],
 ["Goat Holocaust", "Dirty Little Secret", "EP", "Black e pagan", "Black cru/speed/crust", "Não informado", "Não informado", "", 0],
 ["Goat Holocaust", "Satanic Speed Attack", "EP", "Black e pagan", "Black cru/speed/crust", "Não informado", "Não informado", "", 0],
+["Goatest", "GoaTest", "EP", "Death e doom", "Death/grind", "São Paulo", "SP", "", 1],
 ["Godinez", "Gates of Hell", "EP", "Thrash, groove e crossover", "Thrash", "ABC Paulista", "SP", "", 0],
 ["Gods & Punks", "A Shrine By The Sea", "Álbum", "Hard rock, stoner e rock", "Stoner/psicodélico", "Rio de Janeiro", "RJ", "", 1],
 ["Gore-Chan", "Desmembração Perfeita", "EP", "Death e doom", "Slam/death brutal", "Não informado", "Não informado", "", 0],
@@ -419,6 +429,7 @@ const D=[
 ["Kill for Nothing", "Kraken", "Álbum", "Prog, moderno e experimental", "Nu metal", "São Paulo", "SP", "", 1],
 ["Killer Moose", "Killer Moose", "EP", "Death e doom", "Death/hardcore", "Brasília", "DF", "", 0],
 ["Koma", "A realidade é mais sinistra que o capeta", "EP", "Black e pagan", "Death/black/grindcore", "São Paulo/Mogi das Cruzes", "SP", "", 0],
+["Kovtun", "Black Goat", "Álbum", "Black e pagan", "Post-black/post-metal", "São Paulo", "SP", "", 1],
 ["Krig", "Bite My Byte", "Álbum", "Death e doom", "Death progressivo", "Belo Horizonte", "MG", "Hoje baseada em Deux-Montagnes, Canadá", 0],
 ["Laconist", "Where Being Ends, I Begin", "EP", "Death e doom", "Death", "Hortolândia", "SP", "", 1],
 ["Lamento", "Aos Que Lutam Para Existir", "EP", "Hardcore e punk", "Crust/d-beat", "São Paulo", "SP", "", 1],
@@ -445,6 +456,7 @@ const D=[
 ["Linha Morta", "Mínimos Fracassos", "Álbum", "Black e pagan", "Dungeon synth/ambient/black", "Conceição do Coité", "BA", "", 0],
 ["Linha Morta", "Sede Eterna", "EP", "Black e pagan", "Dungeon synth/ambient/black", "Conceição do Coité", "BA", "", 0],
 ["Litosth", "Dreaming", "Álbum", "Black e pagan", "Black/death melódico", "Caxias do Sul", "RS", "", 1],
+["Lizard Cult / Lōtico", "Split", "Split", "Death e doom", "Sludge/doom/post-metal", "Não informado", "SP", "", 1],
 ["Lofi Cocaine", "Lo Fi Cocaine", "EP", "Black e pagan", "Black", "Catanduva", "SP", "", 0],
 ["Lofi Cocaine", "C17H21NO4", "EP", "Black e pagan", "Black", "Catanduva", "SP", "", 0],
 ["Loneshore", "Nothing Left to Deconstruct", "Álbum", "Death e doom", "Doom melódico/progressivo/death", "Rio de Janeiro", "RJ", "", 0],
@@ -454,6 +466,7 @@ const D=[
 ["Luciferian Bloodshed", "Bleeding Wrists", "Álbum", "Black e pagan", "Black depressivo", "Não informado", "Não informado", "", 0],
 ["Luciferian Bloodshed", "A Moment of My Depression...", "Álbum", "Black e pagan", "Black depressivo", "Não informado", "Não informado", "", 0],
 ["Luctiferu", "Legions Rise", "Álbum", "Death e doom", "Death", "Porto Alegre", "RS", "", 0],
+["Ludovic", "Ludovic", "Álbum", "Hardcore e punk", "Pós-punk/pós-hardcore", "São Paulo", "SP", "", 1],
 ["Lufeh", "Overwhelmed", "Álbum", "Prog, moderno e experimental", "Prog", "Não informado", "Internacional", "Fundada por brasileiros, baseada em Los Angeles", 1],
 ["Luiz Toffoli", "Beyond the Garden", "Álbum", "Prog, moderno e experimental", "Prog/power", "Curitiba", "PR", "", 1],
 ["Luiz Toffoli", "When Heaven’s Breeze", "EP", "Prog, moderno e experimental", "Prog/power", "Curitiba", "PR", "", 1],
@@ -462,6 +475,7 @@ const D=[
 ["Luna’s Tangram", "Silent Pain", "Álbum", "Prog, moderno e experimental", "Rock progressivo/AOR", "Não informado", "SP", "Projeto solo de Du Gama", 1],
 ["Luxúria de Lillith", "Venenum Mortis", "Álbum", "Black e pagan", "Black melódico", "Goiânia", "GO", "", 0],
 ["Lybrian", "Labyrinth of Dreams", "Álbum", "Heavy e power", "Power", "São Paulo", "SP", "", 1],
+["Macaco Bong", "Constant Beat Wears Away the Stone", "Álbum", "Prog, moderno e experimental", "Rock instrumental/psicodélico", "São Paulo", "SP", "Banda formada em Cuiabá", 1],
 ["Mad Doc", "Descanse em Paz", "Álbum", "Hardcore e punk", "Horror punk", "Ribeirão Preto", "SP", "", 1],
 ["Mad Sneaks", "Incognito", "Álbum", "Hard rock, stoner e rock", "Grunge/alternativo", "Não informado", "MG", "Regravação em inglês do álbum de estreia, de 2012. Só no Bandcamp e em CD", 1],
 ["Madame Frankenstein", "Too High To Die", "EP", "Hard rock, stoner e rock", "Stoner/doom", "Porto Alegre", "RS", "", 0],
@@ -541,6 +555,7 @@ const D=[
 ["Nebuloso", "1889", "Álbum", "Black e pagan", "Black cru", "Não informado", "SP", "", 0],
 ["Necrohunter", "The Fine Art of Death (Live)", "EP", "Black e pagan", "Black atmosférico", "João Pessoa", "PB", "", 0],
 ["Necrolust Alcoholic", "Hordas do Sol", "Álbum", "Black e pagan", "Black", "Jaboatão dos Guararapes", "PE", "", 0],
+["Negative Summer", "Impossível Não Sentir Nojo da Sua Cara", "Álbum", "Death e doom", "Grindcore/black", "Não informado", "CE", "", 1],
 ["Negativus", "Invidia", "Álbum", "Death e doom", "Death/groove", "João Pessoa", "PB", "", 1],
 ["Nekrommander", "Excruciation Mass", "EP", "Black e pagan", "Black/death", "Petrolina", "PE", "", 0],
 ["Nekropsalms", "Spilling Atrocities as Ethereal Penance", "Álbum", "Death e doom", "Death", "Betim", "MG", "", 0],
@@ -560,8 +575,9 @@ const D=[
 ["Nothïng Face", "Cosmic Power", "EP", "Thrash, groove e crossover", "Thrash/groove", "Rio de Janeiro", "RJ", "", 0],
 ["Número 7", "Submerso, Escuro, Em Paz...", "Álbum", "Death e doom", "Death melódico", "Salvador", "BA", "", 1],
 ["O.R.D.A.", "Raw Blackened Seasons", "EP", "Black e pagan", "Black cru/atmosférico", "Não informado", "RS", "", 0],
-["Obscvre Ser", "O Vazio Não Morre", "EP", "Death e doom", "Sludge", "Não informado", "SP", "", 0],
+["Obscvre Ser", "O Vazio Não Morre", "EP", "Death e doom", "Sludge", "São Paulo", "SP", "", 1],
 ["Ocultus Funerus", "Invocando Encantos Ancestrais", "Álbum", "Black e pagan", "Black", "Belo Jardim/Lajedo", "PE", "", 0],
+["Odradek", "Horror Vacui", "EP", "Prog, moderno e experimental", "Math rock", "Piracicaba", "SP", "", 1],
 ["Offal", "Wide Crimson Eyes in the Dark", "EP", "Death e doom", "Death/goregrind", "Curitiba", "PR", "", 0],
 ["Ohmicius", "A Triangle Urn for the Unbegotten", "Álbum", "Death e doom", "Doom/drone", "Não informado", "RS", "", 0],
 ["One Cross", "Rapid Decay of Sanity", "Álbum", "Black e pagan", "Death com black", "Florianópolis", "SC", "", 0],
@@ -614,6 +630,7 @@ const D=[
 ["Pure Darkness", "Mundo Morto", "EP", "Black e pagan", "Black", "Não informado", "Não informado", "", 0],
 ["Pure Void", "Pure Void", "EP", "Black e pagan", "Black/ambient", "Não informado", "Não informado", "", 0],
 ["Pústula", "Pústula", "EP", "Black e pagan", "Black", "Não informado", "Não informado", "", 0],
+["Putrefacta", "Aesthetics of the Crime Scene", "Coletânea", "Death e doom", "Goregrind", "Não informado", "CE", "Reúne faixas lançadas em splits", 1],
 ["Qerbero", "A Casa de Areia", "EP", "Death e doom", "Sludge/doom", "São Paulo", "SP", "", 0],
 ["Quiáltera", "Soundtrack To The Unravel Of Illusions", "Álbum", "Prog, moderno e experimental", "Progressivo", "São Paulo", "SP", "", 0],
 ["Raiken", "Shattered Shield", "EP", "Death e doom", "Death/thrash", "Brasília", "DF", "", 0],
@@ -670,6 +687,7 @@ const D=[
 ["Shadow Moon", "Devotion and Honor to the Occult", "Álbum", "Black e pagan", "Black", "Serra", "ES", "", 0],
 ["Sigilo de Lúcifer", "Liturgia da Serpente Primordial", "EP", "Black e pagan", "Black sinfônico", "Itaituba", "PA", "", 0],
 ["Skda", "V Element", "Álbum", "Thrash, groove e crossover", "Thrash/groove", "Colatina", "ES", "", 0],
+["Sky Down", "Sky Down", "EP", "Hard rock, stoner e rock", "Noise rock/pós-punk", "Não informado", "SP", "", 1],
 ["Sky in Flames", "Enslaving Humans Through Faith", "EP", "Death e doom", "Doom/death", "Esteio", "RS", "", 1],
 ["Slettylishie", "The Future and the Past", "EP", "Black e pagan", "Post-black", "Manaus", "AM", "", 0],
 ["Solemni", "Fullness", "Álbum", "Prog, moderno e experimental", "Sinfônico/progressivo", "São Bernardo do Campo", "SP", "", 0],
@@ -707,12 +725,15 @@ const D=[
 ["The Bombers", "Noite Alucinante: 30 Anos Ao Vivo", "Ao vivo", "Hardcore e punk", "Punk/hardcore/ska", "Santos", "SP", "", 1],
 ["The Last Sun", "And Cursed is the Fruit of thy Womb", "EP", "Death e doom", "Death", "Curitiba", "PR", "", 0],
 ["The Mask of Tyrant", "Biomechanical", "Álbum", "Heavy e power", "Heavy/thrash", "Nova Lima", "MG", "", 0],
+["The Orange Disaster", "Paralich", "Álbum", "Hard rock, stoner e rock", "Garage/pós-punk", "São Paulo", "SP", "", 1],
 ["The Sea of Sorrow", "Cold Night’s Embrace", "Álbum", "Black e pagan", "Post-black/doom", "Não informado", "Não informado", "", 0],
 ["The Suicide of Zero", "Our First Kiss Was Here – Now I’m in My Funeral", "Álbum", "Black e pagan", "Black depressivo", "Não informado", "SP", "", 0],
 ["The Suicide of Zero", "Høstvind", "EP", "Black e pagan", "Black depressivo", "Não informado", "SP", "", 0],
 ["The Voodoo Kitchen", "Dancing with Angels & Demons", "EP", "Hard rock, stoner e rock", "Hard rock", "Não informado", "Internacional", "Projeto Brasil/Irlanda", 1],
 ["Themalefik", "Covenant Fulfilled", "Álbum", "Black e pagan", "Black/death", "Osasco", "SP", "Hoje baseada em Nagoya, Japão", 1],
+["This Lonely Crowd", "Eldritch Magnificence", "Álbum", "Prog, moderno e experimental", "Shoegaze/post-rock/metal", "Curitiba", "PR", "", 1],
 ["Thorny Woods", "Dendro Dreams", "Álbum", "Black e pagan", "Black", "Lavras", "MG", "", 0],
+["Throe", "II", "EP", "Prog, moderno e experimental", "Post-metal", "São Paulo", "SP", "Projeto solo de Vina Castro, da Huey", 1],
 ["Thunderspell", "Masterpieces Revisited", "EP", "Heavy e power", "Heavy/power", "Belém", "PA", "", 0],
 ["Thy Dying Star", "Ecos Sombrios de Almas Abissais", "Álbum", "Black e pagan", "Black/doom/death", "Não informado", "MG", "", 1],
 ["Tito Falaschi", "Time to Move On", "Álbum", "Heavy e power", "Heavy", "São Paulo", "SP", "Ex-Symbols", 1],
@@ -733,6 +754,7 @@ const D=[
 ["Tropikal Punk", "Tropikal Punk", "Álbum", "Hardcore e punk", "Punk com ritmos do Pará", "Belém", "PA", "", 1],
 ["Trypophöbia", "Supressão Deliberada em Nome do Privilégio", "EP", "Death e doom", "Grindcore", "São Paulo", "SP", "", 0],
 ["Turvo", "Turvo", "EP", "Black e pagan", "Black/ambient", "Não informado", "Não informado", "", 0],
+["Umbilichaos", "Vast Horizon, Narrow Paths", "Coletânea", "Death e doom", "Sludge/doom", "São Paulo", "SP", "", 1],
 ["Umbral", "Metástase", "Álbum", "Thrash, groove e crossover", "Thrash/hardcore", "Araraquara", "SP", "", 1],
 ["Undergust", "Collapsing In Silence", "Álbum", "Thrash, groove e crossover", "Hardcore/thrash", "São Bernardo do Campo", "SP", "", 0],
 ["Undersiege", "Thrashing the World", "Álbum", "Thrash, groove e crossover", "Thrash/death", "Vila Velha", "ES", "", 0],
@@ -820,7 +842,7 @@ const pool=()=>dst?D.filter(r=>r[8]):D;
 const chips=()=>{const p=pool();$('st').innerHTML=['',...S].map(s=>`<button data-s="${s}" aria-pressed="${s===e}">${s==='Não encontrado'?'Sem estilo':s||'Todos os estilos'} (${s?p.filter(r=>r[3]===s).length:p.length})</button>`).join('')};
 const ufs=[...new Set(D.map(r=>r[6]))].sort((a,b)=>(!UF[a]-!UF[b])||(UF[a]||a).localeCompare(UF[b]||b,'pt'));
 $('uf').innerHTML='<option value="">Todos os estados</option>'+ufs.map(u=>`<option value="${u}">${UF[u]||u} (${cnt(6,u)})</option>`).join('');
-$('fm').innerHTML='<option value="">Todos os formatos</option>'+['Álbum','EP','Single','Ao vivo','EP ao vivo'].map(f=>`<option>${f}</option>`).join('');
+$('fm').innerHTML='<option value="">Todos os formatos</option>'+['Álbum','EP','Single','Ao vivo','EP ao vivo','Split','Coletânea'].map(f=>`<option>${f}</option>`).join('');
 // links por "banda|disco". Abrem o disco: m = playlist do álbum no YouTube Music, p = playlist no YouTube, v = vídeo com o disco completo, s = álbum no Spotify
 // Abrem a página da banda: c = YouTube Music, a = Spotify, y = canal no YouTube (t = nome do botão, se for outro). b = Bandcamp, do disco ou da banda. x = 1 esconde as buscas
 let LK={};
