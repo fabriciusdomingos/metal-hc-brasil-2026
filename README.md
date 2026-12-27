@@ -1,6 +1,6 @@
 # Metal e hardcore brasileiros de 2026
 
-Guia com 607 bandas e 739 lançamentos brasileiros de 2026 (álbuns, EPs, singles, splits, coletâneas e discos ao vivo), de metal, hardcore, punk e estilos próximos, como noise, post-rock e pós-punk. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
+Guia com 607 bandas e 740 lançamentos brasileiros de 2026 (álbuns, EPs, singles, splits, coletâneas e discos ao vivo), de metal, hardcore, punk e estilos próximos, como noise, post-rock e pós-punk. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
 
 **Site:** https://fabriciusdomingos.github.io/metal-hc-brasil-2026/
 
@@ -10,7 +10,7 @@ Atualizado em 27 de dezembro de 2026.
 
 - A ordem é alfabética por banda. Não é um ranking.
 - Estilo e origem vêm de sites, catálogos e, em alguns casos, só do resumo da busca. Nem sempre descrevem o disco de 2026.
-- Destaques: 228 lançamentos. Os outros 511 vieram da lista de álbuns e EPs brasileiros de 2026 do Metal Archives.
+- Destaques: 228 lançamentos. Os outros 512 vieram da lista de álbuns e EPs brasileiros de 2026 do Metal Archives.
 - O estilo e a cidade dessas bandas vêm do Metal Archives. Em parte delas, veio de uma cópia pública de novembro de 2024, cruzada pelo nome, então bandas homônimas podem ter o estilo trocado.
 - Podem existir erros e omissões. Correções são bem-vindas.
 
@@ -39,7 +39,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Estilo | Lançamentos |
 | --- | ---: |
 | Black e pagan | 294 |
-| Death e doom | 181 |
+| Death e doom | 182 |
 | Thrash, groove e crossover | 82 |
 | Prog, moderno e experimental | 57 |
 | Heavy e power | 55 |
@@ -66,7 +66,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | PE | 14 |
 | ES | 10 |
 | PB | 9 |
-| RN | 7 |
+| RN | 8 |
 | Internacional | 5 |
 | AM | 5 |
 | AL | 3 |
@@ -85,7 +85,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | --- | ---: |
 | Álbum | 376 |
 | EP | 350 |
-| Ao vivo | 5 |
+| Ao vivo | 6 |
 | EP ao vivo | 2 |
 | Split | 2 |
 | Single | 2 |
