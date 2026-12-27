@@ -142,7 +142,7 @@ def main():
     hoje = datetime.date.today()
     corte = (hoje - datetime.timedelta(days=10)).isoformat()
     fila = [r for r in sorted(D, key=lambda r: (r[0] + '|' + r[1] in feitas, -r[8]))
-            if not ({'m', 'c', 's'} & set(links.get(r[0] + '|' + r[1], {}))) and feitas.get(r[0] + '|' + r[1], '') < corte]
+            if not ({'m', 'c', 's', 'x'} & set(links.get(r[0] + '|' + r[1], {}))) and feitas.get(r[0] + '|' + r[1], '') < corte]
     cont = collections.Counter()
     try:
         # discos que já têm vídeo mas não têm Bandcamp: relê só as descrições (não gasta busca)

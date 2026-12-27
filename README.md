@@ -97,6 +97,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Abyssal Forest | Hoje baseada na Bélgica |
 | Àlfar Quest | Projeto Brasil/EUA/Europa |
 | Andria Busic | Músico do Dr. Sin |
+| Antikisser | Projeto que satiriza o Sepultura. Só no Bandcamp |
 | Arcania | Também em Aparecida de Goiânia, GO |
 | Avidious | Origem brasileira não confirmada: as fontes só citam o multi-instrumentista Chia-Hung “Hank” Lin |
 | Basta | Com ex-integrantes do Uganga |
