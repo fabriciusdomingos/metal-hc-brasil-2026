@@ -1,6 +1,6 @@
 # Metal e hardcore brasileiros de 2026
 
-Guia com 607 bandas e 740 lançamentos brasileiros de 2026 (álbuns, EPs, singles, splits, coletâneas e discos ao vivo), de metal, hardcore, punk e estilos próximos, como noise, post-rock e pós-punk. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
+Guia com 610 bandas e 743 lançamentos brasileiros de 2026 (álbuns, EPs, singles, splits, coletâneas e discos ao vivo), de metal, hardcore, punk e estilos próximos, como noise, post-rock e pós-punk. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
 
 **Site:** https://fabriciusdomingos.github.io/metal-hc-brasil-2026/
 
@@ -43,16 +43,16 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Thrash, groove e crossover | 82 |
 | Prog, moderno e experimental | 57 |
 | Heavy e power | 55 |
-| Hard rock, stoner e rock | 40 |
-| Hardcore e punk | 28 |
+| Hard rock, stoner e rock | 41 |
+| Hardcore e punk | 30 |
 | Não encontrado | 2 |
 
 ## Lançamentos por estado
 
 | Estado | Lançamentos |
 | --- | ---: |
-| SP | 242 |
-| Não informado | 99 |
+| SP | 243 |
+| Não informado | 101 |
 | RS | 59 |
 | RJ | 52 |
 | PR | 51 |
@@ -83,8 +83,8 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 
 | Formato | Lançamentos |
 | --- | ---: |
-| Álbum | 376 |
-| EP | 350 |
+| Álbum | 377 |
+| EP | 352 |
 | Ao vivo | 6 |
 | EP ao vivo | 2 |
 | Split | 2 |
@@ -174,6 +174,8 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 - [Deck: Haru e a Corja, Devorar](https://www.deckdisc.com.br/discos/haru-e-a-corja-devorar/)
 - [Haru e a Corja, Quem Paga? (Tenho Mais Discos Que Amigos)](https://www.tenhomaisdiscosqueamigos.com/2026/12/11/haru-e-a-corja-indignacao-social-single-quem-paga-video/)
 - [Basta, Manual para Dias Estranhos (Rato de Show)](https://www.ratodeshow.com.br/basta-lanca-o-ep-de-estreia-manual-para-dias-estranhos)
+- [Canal do Rock: lançamentos de 2026](https://canaldorock.com.br/lancamentos-do-rock-e-metal-2026-lista-de-albuns/)
+- [Metal Collision](https://www.metal-collision.com/all-metal-releases/), calendário com filtro por país
 - [Subsensor, de Elson Barbosa](https://subsensor.substack.com/): as 47 edições de lançamentos de 2026 e o [top 50 do ano](https://subsensor.substack.com/p/top-50-favoritos-de-2026)
 - [Encyclopaedia Metallum: The Metal Archives](https://www.metal-archives.com/), busca de álbuns e EPs do Brasil em 2026, com estilo e cidade
 - [Metal Catalog](https://plasticfactorywastaken.github.io/metal-archives-catalog/), com dados do [Kaggle](https://www.kaggle.com/datasets/guimacrlh/every-metal-archives-band-october-2024): estilos das bandas
