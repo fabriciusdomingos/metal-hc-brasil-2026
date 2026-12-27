@@ -1,7 +1,7 @@
 """Procura cada disco na busca oficial do YouTube e grava os links confirmados em links.json.
 
 Uso: YOUTUBE_API_KEY=... python3 buscar_links.py [limite]
-Os campos gravados estão explicados em procurar(). Os campos "m" (playlist do álbum no YouTube Music), "s" (álbum no Spotify), "y" (canal no YouTube)
+Os campos gravados estão explicados em procurar(). Os campos "m" (playlist do álbum no YouTube Music), "s" (álbum no Spotify), "a" (banda no Spotify), "y" (canal no YouTube)
 e "x" (esconde as buscas) são postos à mão.
 buscas.json guarda o que já foi procurado; quem não foi achado é tentado de novo após 10 dias.
 """

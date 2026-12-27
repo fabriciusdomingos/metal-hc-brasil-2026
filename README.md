@@ -122,6 +122,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Luna’s Tangram | Projeto solo de Du Gama |
 | Mad Sneaks | Regravação em inglês do álbum de estreia, de 2012. Só no Bandcamp e em CD |
 | Mãe Serpente | Da região do Vale do Aço |
+| Maestrick | EP de covers saindo aos poucos; por enquanto, só “This Is Halloween” |
 | Matanza Inc. | Formada por ex-integrantes do Matanza, do RJ |
 | Mental Autopsy | Também em Brasília, DF |
 | Mortem Solis | Projeto solo |

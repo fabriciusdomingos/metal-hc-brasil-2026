@@ -468,7 +468,7 @@ const D=[
 ["Madame Frankenstein", "Red Woman", "EP", "Hard rock, stoner e rock", "Stoner/doom", "Porto Alegre", "RS", "", 0],
 ["Madhouse", "...If You Worship Me...", "EP", "Thrash, groove e crossover", "Groove/metalcore", "Não informado", "SP", "", 0],
 ["Mãe Serpente", "Volume II – Fúria Sem Olhos", "Álbum", "Hard rock, stoner e rock", "Stoner/doom", "Coronel Fabriciano", "MG", "Da região do Vale do Aço", 1],
-["Maestrick", "Maestrick or Treat", "EP", "Prog, moderno e experimental", "Prog", "São José do Rio Preto", "SP", "", 1],
+["Maestrick", "Maestrick or Treat", "EP", "Prog, moderno e experimental", "Prog", "São José do Rio Preto", "SP", "EP de covers saindo aos poucos; por enquanto, só “This Is Halloween”", 1],
 ["Magistry", "The Delightful Companion", "EP", "Prog, moderno e experimental", "Sinfônico", "Curitiba", "PR", "", 1],
 ["Magistry", "Under the Spell – Live in São Paulo", "Ao vivo", "Prog, moderno e experimental", "Sinfônico", "Curitiba", "PR", "", 1],
 ["magnólia", "Ternura e Violência", "Álbum", "Hardcore e punk", "Screamo/emo", "São Paulo", "SP", "", 1],
@@ -822,7 +822,7 @@ const ufs=[...new Set(D.map(r=>r[6]))].sort((a,b)=>(!UF[a]-!UF[b])||(UF[a]||a).l
 $('uf').innerHTML='<option value="">Todos os estados</option>'+ufs.map(u=>`<option value="${u}">${UF[u]||u} (${cnt(6,u)})</option>`).join('');
 $('fm').innerHTML='<option value="">Todos os formatos</option>'+['Álbum','EP','Single','Ao vivo','EP ao vivo'].map(f=>`<option>${f}</option>`).join('');
 // links por "banda|disco". Abrem o disco: m = playlist do álbum no YouTube Music, p = playlist no YouTube, v = vídeo com o disco completo, s = álbum no Spotify
-// Abrem a página da banda: c = YouTube Music, y = canal no YouTube (t = nome do botão, se for outro). b = Bandcamp, do disco ou da banda. x = 1 esconde as buscas
+// Abrem a página da banda: c = YouTube Music, a = Spotify, y = canal no YouTube (t = nome do botão, se for outro). b = Bandcamp, do disco ou da banda. x = 1 esconde as buscas
 let LK={};
 const IC={d:'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>',
  p:'<svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="3.2" r="2.6"/><path d="M1 12a5 5 0 0 1 10 0z"/></svg>',
@@ -834,7 +834,7 @@ const rel=r=>{const q=encodeURIComponent(r[0]+' '+r[1]),k=LK[r[0]+'|'+r[1]]||{};
  const a=[k.m?['YouTube Music','https://music.youtube.com/playlist?list='+k.m,'d']:k.c?['YouTube Music','https://music.youtube.com/channel/'+k.c,'p']:['YouTube Music','https://music.youtube.com/search?q='+q,'s'],
   k.p||k.m?['YouTube','https://www.youtube.com/playlist?list='+(k.p||k.m),'d']:k.v?['YouTube','https://www.youtube.com/watch?v='+k.v,'d']:k.y?[k.t||'YouTube',k.y,'p']:['YouTube','https://www.youtube.com/results?search_query='+q,'s'],
   ...(k.b?[['Bandcamp',k.b,/\/(album|track)\//.test(k.b)?'d':'p']]:[]), // só com link direto confirmado
-  k.s?['Spotify','https://open.spotify.com/album/'+k.s,'d']:['Spotify','https://open.spotify.com/search/'+q,'s']].filter(z=>!k.x||z[2]!=='s');
+  k.s?['Spotify','https://open.spotify.com/album/'+k.s,'d']:k.a?['Spotify','https://open.spotify.com/artist/'+k.a,'p']:['Spotify','https://open.spotify.com/search/'+q,'s']].filter(z=>!k.x||z[2]!=='s');
  return `<div class="r"><p class="d">${esc(r[1])} <span>· ${esc(r[2])}</span></p><div class="k">${a.map(bt).join('')}</div></div>`};
 $('lg').innerHTML=[['d','Abre direto no disco'],['p','Abre a página da banda'],['s','Abre uma busca: confira se é a banda certa']].map(([t,x])=>`<li class="${t}"><span>${IC[t]}</span>${x}</li>`).join('');
 const card=(g,p)=>{const r=g[0];
