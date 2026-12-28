@@ -41,18 +41,18 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Black e pagan | 294 |
 | Death e doom | 182 |
 | Thrash, groove e crossover | 82 |
-| Prog, moderno e experimental | 57 |
+| Prog, moderno e experimental | 58 |
 | Heavy e power | 55 |
 | Hard rock, stoner e rock | 41 |
 | Hardcore e punk | 31 |
-| Não encontrado | 2 |
+| Não encontrado | 1 |
 
 ## Lançamentos por estado
 
 | Estado | Lançamentos |
 | --- | ---: |
-| SP | 244 |
-| Não informado | 101 |
+| SP | 245 |
+| Não informado | 100 |
 | RS | 59 |
 | RJ | 52 |
 | PR | 51 |
