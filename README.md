@@ -39,13 +39,12 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Estilo | Lançamentos |
 | --- | ---: |
 | Black e pagan | 294 |
-| Death e doom | 182 |
+| Death e doom | 183 |
 | Thrash, groove e crossover | 82 |
 | Prog, moderno e experimental | 58 |
 | Heavy e power | 55 |
 | Hard rock, stoner e rock | 41 |
 | Hardcore e punk | 31 |
-| Não encontrado | 1 |
 
 ## Lançamentos por estado
 
