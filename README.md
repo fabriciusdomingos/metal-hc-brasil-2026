@@ -83,13 +83,13 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 
 | Formato | Lançamentos |
 | --- | ---: |
-| Álbum | 377 |
-| EP | 353 |
+| Álbum | 375 |
+| EP | 354 |
 | Ao vivo | 6 |
+| Coletânea | 3 |
 | EP ao vivo | 2 |
 | Split | 2 |
 | Single | 2 |
-| Coletânea | 2 |
 
 ## Observações sobre bandas
 
@@ -121,11 +121,12 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Indira Castillo | Ex-vocalista da Malvada |
 | Ivan Busic | Músico do Dr. Sin |
 | Karen Dió | Ex-vocalista da Violet Soda |
+| Kill for Nothing | Singles antigos remasterizados e uma inédita |
 | Krig | Hoje baseada em Deux-Montagnes, Canadá |
 | Lamúria Abissal | Também em Paulo Afonso, BA |
 | Left Arm Jack | Projeto Brasil/Canadá/Alemanha |
 | Lufeh | Fundada por brasileiros, baseada em Los Angeles |
-| Luna’s Tangram | Projeto solo de Du Gama |
+| Luna’s Tangram | Projeto solo de Du Gama; EP em CD e vinil |
 | Macaco Bong | Banda formada em Cuiabá |
 | Mad Sneaks | Regravação em inglês do álbum de estreia, de 2012. Só no Bandcamp e em CD |
 | Mãe Serpente | Da região do Vale do Aço |
