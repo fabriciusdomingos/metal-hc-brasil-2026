@@ -1,6 +1,6 @@
 # Metal e hardcore brasileiros de 2026
 
-Guia com 609 bandas e 744 lançamentos brasileiros de 2026 (álbuns, EPs, singles, splits, coletâneas e discos ao vivo), de metal, hardcore, punk e estilos próximos, como noise, post-rock e pós-punk. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
+Guia com 609 bandas e 745 lançamentos brasileiros de 2026 (álbuns, EPs, singles, splits, coletâneas e discos ao vivo), de metal, hardcore, punk e estilos próximos, como noise, post-rock e pós-punk. No site dá para filtrar por estilo, estado e formato, buscar por banda, disco ou cidade e sortear um disco.
 
 **Site:** https://fabriciusdomingos.github.io/metal-hc-brasil-2026/
 
@@ -10,7 +10,7 @@ Atualizado em 27 de dezembro de 2026.
 
 - A ordem é alfabética por banda. Não é um ranking.
 - Estilo e origem vêm de sites, catálogos e, em alguns casos, só do resumo da busca. Nem sempre descrevem o disco de 2026.
-- Destaques: 230 lançamentos. Os outros 514 vieram da lista de álbuns e EPs brasileiros de 2026 do Metal Archives.
+- Destaques: 230 lançamentos. Os outros 515 vieram da lista de álbuns e EPs brasileiros de 2026 do Metal Archives.
 - O estilo e a cidade dessas bandas vêm do Metal Archives. Em parte delas, veio de uma cópia pública de novembro de 2024, cruzada pelo nome, então bandas homônimas podem ter o estilo trocado.
 - Podem existir erros e omissões. Correções são bem-vindas.
 
@@ -38,7 +38,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 
 | Estilo | Lançamentos |
 | --- | ---: |
-| Black e pagan | 294 |
+| Black e pagan | 295 |
 | Death e doom | 183 |
 | Thrash, groove e crossover | 84 |
 | Prog, moderno e experimental | 56 |
@@ -52,7 +52,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | --- | ---: |
 | SP | 246 |
 | Não informado | 100 |
-| RS | 59 |
+| RS | 60 |
 | RJ | 52 |
 | PR | 51 |
 | MG | 50 |
@@ -81,7 +81,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 
 | Formato | Lançamentos |
 | --- | ---: |
-| Álbum | 373 |
+| Álbum | 374 |
 | EP | 356 |
 | Ao vivo | 6 |
 | Coletânea | 3 |
