@@ -138,6 +138,7 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Pulsar | Nas redes, Pulsar HM |
 | Putrefacta | Reúne faixas lançadas em splits |
 | Ritualist | Da região metropolitana de Porto Alegre |
+| Sekten7 | Parece uma experimentação: cada disco traz várias mixagens da mesma música. Bem repetitivos |
 | Self-Deceiver | Hoje baseada em Bogotá, Colômbia |
 | Sepultura | EP de despedida, após mais de 40 anos de carreira |
 | Storia | Também em São Paulo |
