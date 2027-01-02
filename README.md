@@ -156,6 +156,10 @@ O filtro pode ter falhado. Se você percebeu alguma que passou, por favor avise 
 | Vítor Gomes | Nascido em Teresina (PI), radicado em Campinas |
 | Wild Hunt | Formada em Aracaju, SE |
 
+## Reviews
+
+A pasta `reviews/` tem os reviews escritos pelo Fabricius, cada um em português e em inglês. São opinião pessoal. O `reviews.json` diz à lista quais discos têm review. As capas são carregadas do Bandcamp e do YouTube e pertencem às bandas e aos artistas.
+
 ## Fontes
 
 - [Roadie Crew: Melhores de 2026](https://roadiecrew.com/melhores-de-2026/)

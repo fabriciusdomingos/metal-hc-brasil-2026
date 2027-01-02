@@ -36,7 +36,7 @@ header p{margin:8px 0 0;max-width:60ch}
 #st{display:flex;gap:8px;overflow-x:auto;padding:10px 2px;scrollbar-width:none}
 #st button{flex:none;border:2px solid var(--ink);background:none;padding:0 12px;font-weight:600}
 #st [aria-pressed=true]{background:var(--ink);color:var(--bg)}
-#sel{display:grid;grid-template-columns:1fr 1fr;margin-top:10px;border:2px solid var(--ink)}#sel button{border:0;background:none;font-weight:700;padding:0 8px}#sel [aria-pressed=true]{background:var(--red);color:#fff}
+#sel{display:flex;margin-top:10px;border:2px solid var(--ink)}#sel button{flex:1 1 auto;border:0;background:none;font-weight:700;padding:0 8px}#sel [aria-pressed=true]{background:var(--red);color:#fff}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 select{width:100%;border:2px solid var(--ink);background:var(--bg);padding:0 8px;border-radius:0}
 .tot{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:14px 0}
@@ -46,9 +46,17 @@ select{width:100%;border:2px solid var(--ink);background:var(--bg);padding:0 8px
 [hidden]{display:none!important}
 @media(min-width:760px){.bar .in{display:grid;grid-template-columns:1fr 1fr;column-gap:12px}#sel{margin:0}.two{grid-column:1/-1}#st{grid-column:1/-1;grid-row:2;flex-wrap:wrap}}
 </style>
+<style>
+#ur{padding:18px 0 14px}#ur .hd{display:flex;justify-content:space-between;align-items:center;gap:12px}#ur .hd a{font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+#ur ul{list-style:none;margin:4px 0 0;padding:0 0 4px;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
+#ur li{flex:0 0 min(82%,330px);scroll-snap-align:start;display:flex}#ur li a{flex:1;display:flex;flex-direction:column;align-items:flex-start;border:2px solid var(--ink);padding:12px 14px 14px;color:inherit;text-decoration:none}
+#ur h3{font-size:23px;overflow-wrap:anywhere}#ur p{margin:2px 0 0}#ur .ch{margin:8px 0 12px}#ur li a{position:relative}#ur li img{position:absolute;top:12px;right:12px;width:72px;height:72px;object-fit:cover}#ur li :is(h3,.al){padding-right:82px}#ur .al{font-weight:600;min-height:46px}#ur .gb{margin-top:auto;font-weight:700;color:#fff;background:var(--red);padding:3px 8px;font-size:15px}
+@media(min-width:760px){#ur li{flex:1 1 0}}
+</style>
+<section id="ur" aria-label="Últimos reviews" hidden><div class="in"><div class="hd"><h2>Últimos reviews</h2><a href="reviews/">Ver todos</a></div><ul></ul></div></section>
 <div class="bar"><div class="in">
 <input id="q" type="search" placeholder="Buscar banda, disco ou cidade" aria-label="Buscar banda, disco ou cidade" autocomplete="off">
-<div id="sel" role="group" aria-label="Seleção"><button data-d="">Tudo (745)</button><button data-d="1">Destaques (230)</button></div>
+<div id="sel" role="group" aria-label="Seleção"><button data-d="">Tudo (745)</button><button data-d="1">Destaques (230)</button><button data-d="r" hidden></button></div>
 <div id="st" role="group" aria-label="Estilo"></div>
 <div class="two"><select id="uf" aria-label="Estado"></select><select id="fm" aria-label="Formato"></select></div>
 </div></div>
@@ -70,6 +78,7 @@ h2{font-size:23px;overflow-wrap:anywhere}
 #lg{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px}#lg li{font-weight:400;display:flex;align-items:center;gap:8px}#lg li>span{width:32px;justify-content:center;padding:5px 0}
 .pick{background:var(--red);color:#fff;padding:16px!important;margin-bottom:12px;border:0!important;grid-column:1/-1}
 .pick :is(.m,.o,a){color:#fff}
+.rv{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
 #no{padding:30px 0}
 footer{margin-top:40px;background:#141111;color:#f4efec;padding:28px 0 40px}
 footer h3{font-size:24px}footer a{color:#ff9a9f}footer p{max-width:68ch}
@@ -85,6 +94,7 @@ footer .f{display:flex;flex-wrap:wrap;gap:4px 20px}footer .f a{min-height:44px;d
 <p>Nomes e títulos estão como foram lançados, e alguns são bem pesados. A lista não é uma recomendação das ideias de cada banda.</p>
 <p id="ns"><strong>Sem espaço para neonazismo.</strong> Bandas neonazistas ou com qualquer tipo de apologia ao nazismo foram excluídas da lista. Discos lançados por selos ligados ao NSBM (black metal neonazista) também ficam de fora, mesmo quando não encontramos apologia da própria banda. Se você perceber alguma que passou pelo filtro, por favor avise quem te mandou este link ou <a href="https://github.com/fabriciusdomingos/metal-hc-brasil-2026/issues">escreva aqui</a>, que ela será removida.</p>
 <p>Os links têm três estilos, explicados no topo da lista: os que abrem direto no disco, os que abrem a página da banda e os que fazem uma busca pelo nome. Todo dia uma rotina procura novos links diretos, e as buscas vão sendo trocadas por eles. Alguns discos não estão em todas as plataformas. Muitos links foram achados automaticamente, então avise se algum abrir a banda errada.</p>
+<p>Os <a href="reviews/">reviews</a> são opinião pessoal do Fabricius. Cada um tem uma versão em inglês.</p>
 <p>Atualizada em 27 de dezembro de 2026. Fontes principais:</p>
 <div class="f"><a href="https://www.metal-archives.com/">Metal Archives</a><a href="https://roadiecrew.com/melhores-de-2026/">Roadie Crew</a><a href="https://www.mundometalbr.com/21-bandas-brasileiras-que-mandaram-muito-bem-em-2026/">Mundo Metal</a><a href="https://headbangersbr.com/20-excelentes-albuns-e-eps-de-bandas-brasileiras-de-rock-e-heavy-metal-lancados-em-2026/">Headbangers BR</a><a href="https://whiplash.net/materias/news_664/386060-melhores2026.html">Whiplash</a><a href="https://subsensor.substack.com/p/top-50-favoritos-de-2026">Subsensor</a><a href="https://osubsolo.com/cinco-albuns-conceituais-do-metal-nacional-lancados-em-2026">O SubSolo</a><a href="https://www.spirit-of-metal.com/en/bands/Brazil/2">Spirit of Metal</a><a href="https://github.com/fabriciusdomingos/metal-hc-brasil-2026#fontes">Todas as fontes</a></div></div></footer>
 <script>{
@@ -844,15 +854,16 @@ const UF={"AC": "Acre", "AL": "Alagoas", "AM": "Amazonas", "AP": "Amapá", "BA":
 const S=['Thrash, groove e crossover','Hardcore e punk','Death e doom','Black e pagan','Heavy e power','Prog, moderno e experimental','Hard rock, stoner e rock','Não encontrado'].filter(s=>D.some(r=>r[3]===s));
 const cnt=(i,v)=>D.filter(r=>r[i]===v).length;
 const hay=D.map(r=>nrm([r[0],r[1],r[4],r[5],UF[r[6]]||''].join(' ')));
-let e='',dst='',pick=null;
-const pool=()=>dst?D.filter(r=>r[8]):D;
+let e='',dst='',pick=null,RV={};
+const inSel=r=>!dst||(dst==='r'?RV[r[0]+'|'+r[1]]:r[8]);
+const pool=()=>D.filter(inSel);
 const chips=()=>{const p=pool();$('st').innerHTML=['',...S].map(s=>`<button data-s="${s}" aria-pressed="${s===e}">${s==='Não encontrado'?'Sem estilo':s||'Todos os estilos'} (${s?p.filter(r=>r[3]===s).length:p.length})</button>`).join('')};
 const ufs=[...new Set(D.map(r=>r[6]))].sort((a,b)=>(!UF[a]-!UF[b])||(UF[a]||a).localeCompare(UF[b]||b,'pt'));
 $('uf').innerHTML='<option value="">Todos os estados</option>'+ufs.map(u=>`<option value="${u}">${UF[u]||u} (${cnt(6,u)})</option>`).join('');
 $('fm').innerHTML='<option value="">Todos os formatos</option>'+['Álbum','EP','Single','Ao vivo','EP ao vivo','Split','Coletânea'].map(f=>`<option>${f}</option>`).join('');
 // links por "banda|disco". Abrem o disco: m = playlist do álbum no YouTube Music, p = playlist no YouTube, v = vídeo com o disco completo, s = álbum no Spotify
 // Abrem a página da banda: c = YouTube Music, a = Spotify, y = canal no YouTube (t = nome do botão, se for outro). b = Bandcamp, do disco ou da banda. x = 1 esconde as buscas
-let LK={};
+let LK={}; // RV = reviews.json, por "banda|disco"
 const IC={d:'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>',
  p:'<svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="3.2" r="2.6"/><path d="M1 12a5 5 0 0 1 10 0z"/></svg>',
  s:'<svg viewBox="0 0 12 12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="5" cy="5" r="3.6"/><path d="M8 8l3.4 3.4"/></svg>'};
@@ -864,7 +875,7 @@ const rel=r=>{const q=encodeURIComponent(r[0]+' '+r[1]),k=LK[r[0]+'|'+r[1]]||{};
   k.p||k.m?['YouTube','https://www.youtube.com/playlist?list='+(k.p||k.m),'d']:k.v?['YouTube','https://www.youtube.com/watch?v='+k.v,'d']:k.y?[k.t||'YouTube',k.y,'p']:['YouTube','https://www.youtube.com/results?search_query='+q,'s'],
   ...(k.b?[['Bandcamp',k.b,/\/(album|track)\//.test(k.b)?'d':'p']]:[]), // só com link direto confirmado
   k.s?['Spotify','https://open.spotify.com/album/'+k.s,'d']:k.a?['Spotify','https://open.spotify.com/artist/'+k.a,'p']:['Spotify','https://open.spotify.com/search/'+q,'s']].filter(z=>!k.x||z[2]!=='s');
- return `<div class="r"><p class="d">${esc(r[1])} <span>· ${esc(r[2])}</span></p><div class="k">${a.map(bt).join('')}</div></div>`};
+ return `<div class="r"><p class="d">${esc(r[1])} <span>· ${esc(r[2])}</span></p>${RV[r[0]+'|'+r[1]]?`<a class="rv" href="reviews/${esc(RV[r[0]+'|'+r[1]].u)}/">Ler o review</a>`:''}<div class="k">${a.map(bt).join('')}</div></div>`};
 $('lg').innerHTML=[['d','Abre direto no disco'],['p','Abre a página da banda'],['s','Abre uma busca: confira se é a banda certa']].map(([t,x])=>`<li class="${t}"><span>${IC[t]}</span>${x}</li>`).join('');
 const card=(g,p)=>{const r=g[0];
  const loc=[r[5]!==NI&&r[5],r[6]!==NI&&r[6]!=='Não confirmado'&&(r[5]===NI?UF[r[6]]||r[6]:r[6])].filter(Boolean).join(', ');
@@ -874,7 +885,7 @@ const card=(g,p)=>{const r=g[0];
 const group=a=>{const m=new Map;for(const r of a)m.has(r[0])?m.get(r[0]).push(r):m.set(r[0],[r]);return[...m.values()]};
 let now=[];
 const draw=()=>{const w=nrm($('q').value).split(/\s+/).filter(Boolean),u=$('uf').value,f=$('fm').value;
- now=D.filter((r,i)=>(!dst||r[8])&&(!e||r[3]===e)&&(!u||r[6]===u)&&(!f||r[2]===f)&&w.every(x=>hay[i].includes(x)));
+ now=D.filter((r,i)=>inSel(r)&&(!e||r[3]===e)&&(!u||r[6]===u)&&(!f||r[2]===f)&&w.every(x=>hay[i].includes(x)));
  if(pick&&!now.includes(pick))pick=null;
  const bs=group(now);
  $('l').innerHTML=(pick?card([pick],1):'')+bs.map(g=>card(g)).join('');
@@ -893,6 +904,9 @@ $('rnd').onclick=()=>{pick=now[Math.floor(Math.random()*now.length)];draw();top_
 $('ir').onclick=v=>{v.preventDefault();const t=$('sobre');t.style.scrollMarginTop=document.querySelector('.bar').offsetHeight+16+'px';t.scrollIntoView();t.focus({preventScroll:true})};
 addEventListener('hashchange',fromHash);
 fromHash();
+fetch('reviews.json').then(r=>r.ok?r.json():{}).then(j=>{RV=j;const a=Object.entries(j).sort((x,y)=>y[1].n-x[1].n),b=$('sel').querySelector('[data-d=r]');if(!a.length)return;
+ b.textContent='Reviews ('+a.length+')';b.hidden=false;$('ur').hidden=false;
+ $('ur').querySelector('ul').innerHTML=a.slice(0,3).map(([k,v])=>{const[w,x]=k.split('|');return`<li><a href="reviews/${esc(v.u)}/">${v.i?`<img src="${esc(v.i)}" width="72" height="72" alt="">`:''}<h3>${esc(w)}</h3><p class="al">${esc(x)}</p><p class="ch">${esc(v.c)}</p><span class="gb">${esc(v.g)}</span></a></li>`}).join('');draw()}).catch(()=>{});
 fetch('links.json').then(r=>r.ok?r.json():{}).then(j=>{LK=j;draw()}).catch(()=>{});
 }
 </script></body></html>
